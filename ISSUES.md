@@ -30,6 +30,50 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [5a4e00147496] `editor`: LLM call failed for 50680175: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [520c838e8e0d] `editor`: LLM call failed for 50641990: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [c9c864ce3467] `editor`: LLM call failed for 50682381: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [dae145cc57a5] `editor`: LLM call failed for 50683972: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [b53ad9f1e9ea] `editor`: LLM call failed for 50685643: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [fb58fe5619cc] `editor`: LLM call failed for 50684400: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [24183c4a16b6] `editor`: LLM call failed for 50689389: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [2daa458c0741] `editor`: LLM call failed for 50686078: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [8e99fce9fb79] `editor`: LLM call failed for 50686688: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [33a218d633c0] `editor`: LLM call failed for 50687538: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [e7bc28ce4113] `editor`: LLM call failed for 50690625: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [2a74a82c17e7] `editor`: LLM call failed for 50687448: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [ff8419a487a0] `editor`: LLM call failed for 50665337: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [a235aadf4217] `editor`: LLM call failed for 50680841: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [5d9bab271581] `editor`: LLM call failed for 50693315: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [9941dff3c200] `editor`: LLM call failed for 50690685: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [335e71262f48] `editor`: LLM call failed for 50689903: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [477392348d60] `editor`: LLM call failed for 50690043: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [1d12ab030f31] `editor`: LLM call failed for 50693649: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [63342529044b] `editor`: LLM call failed for 50689816: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [dbd713c11878] `editor`: LLM call failed for 50691466: ANTHROPIC_API_KEY is not set (first seen 2026-11-30)
+
+- [8712f06131ee] `extractor`: HTTP 503 for https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf (first seen 2026-11-30)
+
 - [87c36e651a43] `editor`: LLM call failed for 50666279: ANTHROPIC_API_KEY is not set (first seen 2026-11-29)
 
 - [960ec8ffa71b] `editor`: LLM call failed for 50671301: ANTHROPIC_API_KEY is not set (first seen 2026-11-29)
