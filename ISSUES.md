@@ -30,6 +30,96 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [7e94b23a3227] `editor`: LLM call failed for 50707490: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [4df30e4f666f] `editor`: LLM call failed for 50699057: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [64f62a7bcf20] `editor`: LLM call failed for 50704595: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [b776714374d1] `editor`: LLM call failed for 50712416: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [59094405a850] `editor`: LLM call failed for 50709211: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [cd001b1e2745] `editor`: LLM call failed for 50717723: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [c947bfc4811d] `editor`: LLM call failed for 50714812: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [22f9a0145d2f] `editor`: LLM call failed for 50710127: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [90db823c868f] `editor`: LLM call failed for 50712373: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [4fda69f63c44] `editor`: LLM call failed for 50713342: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [b565208dcea9] `editor`: LLM call failed for 50716345: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [0ecd83ac7e1e] `editor`: LLM call failed for 50720975: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [52973c32217e] `editor`: LLM call failed for 50713581: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [7ba8b9a93d25] `editor`: LLM call failed for 50713966: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [158fd3d935d8] `editor`: LLM call failed for 50712143: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [241f395308e1] `editor`: LLM call failed for 50723511: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [9eb9521bc2de] `editor`: LLM call failed for 50722317: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [8c89ce2a596e] `editor`: LLM call failed for 50717029: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [d5497b2448dd] `editor`: LLM call failed for 50695740: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [0f9bc7b3d73b] `editor`: LLM call failed for 50687515: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [9c5deb8a1501] `editor`: LLM call failed for 50724245: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [e77b9b2e2d96] `editor`: LLM call failed for 50729515: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [542550e111c6] `editor`: LLM call failed for 50715275: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [8da5c852ddb5] `editor`: LLM call failed for 50723105: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [f650de1e010d] `editor`: LLM call failed for 50721809: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [55ece0dbcd87] `editor`: LLM call failed for 50716305: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [9bba4ca159e4] `editor`: LLM call failed for 50717614: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [e735f289254e] `editor`: LLM call failed for 50720734: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [ec6f5a1cf851] `editor`: LLM call failed for 50719485: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [2c17cba74c4c] `editor`: LLM call failed for 50724381: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [7338a2315710] `editor`: LLM call failed for 50718594: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [8b3094d2808d] `editor`: LLM call failed for 50717444: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [d93773ba65d8] `editor`: LLM call failed for 50726701: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [e2864343ad3d] `editor`: LLM call failed for 50698717: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [ca08a0621c6b] `editor`: LLM call failed for 50724771: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [eea3a6c37898] `editor`: LLM call failed for 50724017: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [dd866c1b3320] `editor`: LLM call failed for 50727922: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [87ad4b015672] `editor`: LLM call failed for 50718402: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [ca519c4c478b] `editor`: LLM call failed for 50728302: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
+
+- [2ab24d631f26] `extractor`: bot-block page detected: https://blog.cloudflare.com/open-clairic/ (first seen 2026-12-02)
+
+- [009071cdd958] `extractor`: bot-block page detected: https://blog.cloudflare.com/pq-is-still-safe/ (first seen 2026-12-02)
+
+- [1bfdbc09ea2a] `extractor`: bot-blocked (403): https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da (first seen 2026-12-02)
+
+- [90026d298de8] `extractor`: failed to fetch https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/: HTTPSConnectionPool(host='www.mediaplaynews.com', port=443): Max retries exceeded with url: /the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mediaplaynews.com', port=443) at 0x73e8a86c6450>, 'Connection to www.mediaplaynews.com timed out. (connect timeout=15)')) (first seen 2026-12-02)
+
+- [acc731c96da0] `extractor`: bot-block page detected: https://deadline.com/2026/12/michael-caine-dead-2-1237237066/ (first seen 2026-12-02)
+
+- [fc0040abfc3a] `extractor`: bot-blocked (403): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ (first seen 2026-12-02)
+
 - [d7ca7385e858] `editor`: LLM call failed for 50678242: ANTHROPIC_API_KEY is not set (first seen 2026-12-01)
 
 - [f78c9291ad7c] `editor`: LLM call failed for 50635246: ANTHROPIC_API_KEY is not set (first seen 2026-12-01)
