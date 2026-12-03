@@ -30,6 +30,74 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [f4614803d677] `editor`: LLM call failed for 50732263: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [95f9aee1b415] `editor`: LLM call failed for 50690132: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [759b18fd88e4] `editor`: LLM call failed for 50733552: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [6fcbef3ea346] `editor`: LLM call failed for 50733624: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [abdbf7432716] `editor`: LLM call failed for 50716606: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [8f51adc1f737] `editor`: LLM call failed for 50733083: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [6c8f9b69320c] `editor`: LLM call failed for 50734745: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [3c6b59b49be7] `editor`: LLM call failed for 50719276: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [1a8361e91f02] `editor`: LLM call failed for 50736864: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [e12b5a66ff2b] `editor`: LLM call failed for 50735572: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [d067df73df40] `editor`: LLM call failed for 50729675: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [5cca1ebd9c52] `editor`: LLM call failed for 50730556: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [cfa9d63bd166] `editor`: LLM call failed for 50742477: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [4acd8ab47654] `editor`: LLM call failed for 50740554: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [ca473c2436a3] `editor`: LLM call failed for 50732864: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [1680bd0db397] `editor`: LLM call failed for 50734452: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [c580a9b1cec6] `editor`: LLM call failed for 50736464: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [f68966d39b16] `editor`: LLM call failed for 50739205: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [1d44f8fa2802] `editor`: LLM call failed for 50705804: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [b5f9ef2df02c] `editor`: LLM call failed for 50740535: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [d8b093f85bde] `editor`: LLM call failed for 50742379: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [fed24532214c] `editor`: LLM call failed for 50747415: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [6d9eb4d2f3b4] `editor`: LLM call failed for 50746447: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [94c8ae8f9b3f] `editor`: LLM call failed for 50751083: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [3c9cab4277bf] `editor`: LLM call failed for 50748433: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [a9f0294bc165] `editor`: LLM call failed for 50747624: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [b4089d4a264c] `editor`: LLM call failed for 50748168: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [cc15957fe6ca] `editor`: LLM call failed for 50749139: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [d4eb75f67568] `editor`: LLM call failed for 50749376: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
+
+- [f0318f7a19a5] `extractor`: HTTP 401 for https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236 (first seen 2026-12-03)
+
+- [23f3c7f9c138] `extractor`: failed to fetch https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/: HTTPSConnectionPool(host='www.mediaplaynews.com', port=443): Max retries exceeded with url: /the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mediaplaynews.com', port=443) at 0x7217c8e5d110>, 'Connection to www.mediaplaynews.com timed out. (connect timeout=15)')) (first seen 2026-12-03)
+
+- [057499383232] `extractor`: failed to fetch https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396: HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=15) (first seen 2026-12-03)
+
+- [753d041174ba] `extractor`: bot-blocked (403): https://www.science.org/content/blog-post/stop-it-just-stop-it (first seen 2026-12-03)
+
+- [7b63df59c47d] `extractor`: bot-block page detected: https://blog.cloudflare.com/project-quantum-leap/ (first seen 2026-12-03)
+
 - [7e94b23a3227] `editor`: LLM call failed for 50707490: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
 
 - [4df30e4f666f] `editor`: LLM call failed for 50699057: ANTHROPIC_API_KEY is not set (first seen 2026-12-02)
