@@ -30,6 +30,36 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [09b11a29c397] `editor`: LLM call failed for 50707866: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [dfdbd7878f91] `editor`: LLM call failed for 50752383: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [359cc0d7b6d7] `editor`: LLM call failed for 50745210: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [bf7c05548827] `editor`: LLM call failed for 50706368: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [c01b1bb63c98] `editor`: LLM call failed for 50756365: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [b64da27dd7f9] `editor`: LLM call failed for 50745164: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [c6748e36fea1] `editor`: LLM call failed for 50752861: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [013cfcaf1a93] `editor`: LLM call failed for 50736311: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [f394025a5321] `editor`: LLM call failed for 50736151: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [1b4326bf0bf4] `editor`: LLM call failed for 50750276: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [c161e6b6ad52] `editor`: LLM call failed for 50751970: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [abb58237aaa1] `editor`: LLM call failed for 50755448: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [619bd6d08fb5] `editor`: LLM call failed for 50754860: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [63eedc2630c2] `editor`: LLM call failed for 50756729: ANTHROPIC_API_KEY is not set (first seen 2026-12-04)
+
+- [9690b399f1c4] `extractor`: bot-blocked (403): https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031 (first seen 2026-12-04)
+
 - [f4614803d677] `editor`: LLM call failed for 50732263: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
 
 - [95f9aee1b415] `editor`: LLM call failed for 50690132: ANTHROPIC_API_KEY is not set (first seen 2026-12-03)
