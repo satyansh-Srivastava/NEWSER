@@ -30,6 +30,60 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [1d37d35981e7] `editor`: LLM call failed for 50713045: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [25ffc2ca6716] `editor`: LLM call failed for 50763084: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [97edb1afc67d] `editor`: LLM call failed for 50764602: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [854ef6a79b14] `editor`: LLM call failed for 50767519: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [514ec906a2f6] `editor`: LLM call failed for 50763308: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [1e2dab197937] `editor`: LLM call failed for 50761885: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [a8e07a0b45a2] `editor`: LLM call failed for 50767789: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [ab812433c9d8] `editor`: LLM call failed for 50770294: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [a8d2391585ce] `editor`: LLM call failed for 50769342: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [2c27b0f81179] `editor`: LLM call failed for 50770393: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [06082c4158b4] `editor`: LLM call failed for 50763626: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [264726b96aa4] `editor`: LLM call failed for 50769052: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [0becef332d51] `editor`: LLM call failed for 50772179: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [9ed9a5a1a1e6] `editor`: LLM call failed for 50770612: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [82c1fff84d41] `editor`: LLM call failed for 50773516: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [2ec4d827de0c] `editor`: LLM call failed for 50770970: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [af5ac27a4587] `editor`: LLM call failed for 50773224: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [b52562a4eb75] `editor`: LLM call failed for 50777628: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [99921f073ce6] `editor`: LLM call failed for 50778105: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [12323aadac89] `editor`: LLM call failed for 50775795: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [3eb9b743f3e9] `editor`: LLM call failed for 50774578: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [bb9506e3f094] `editor`: LLM call failed for 50772977: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [5640206209d2] `editor`: LLM call failed for 50772169: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [27e476dfde4c] `editor`: LLM call failed for 50778049: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [746e76de1256] `editor`: LLM call failed for 50775641: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [ff32aaedfacb] `editor`: LLM call failed for 50761662: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
+
+- [41ede93c7a60] `extractor`: bot-blocked (403): https://calmatters.digitaldemocracy.org/bills/b-29278 (first seen 2026-12-06)
+
 - [1921db01dceb] `editor`: LLM call failed for 50757204: ANTHROPIC_API_KEY is not set (first seen 2026-12-05)
 
 - [65b8cc2955ca] `editor`: LLM call failed for 50754549: ANTHROPIC_API_KEY is not set (first seen 2026-12-05)
