@@ -30,6 +30,62 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [ccea3ae2bfa7] `editor`: LLM call failed for 50756452: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [02350bb49379] `editor`: LLM call failed for 50770896: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [f48f316b28ae] `editor`: LLM call failed for 50776787: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [9568732d7fa0] `editor`: LLM call failed for 50784182: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [36799474fabe] `editor`: LLM call failed for 50780145: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [ac4e4dfd4fa5] `editor`: LLM call failed for 50778976: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [79e808f3ae17] `editor`: LLM call failed for 50781605: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [a765ee2fbddf] `editor`: LLM call failed for 50781892: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [839a8c988fab] `editor`: LLM call failed for 50776982: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [7447b2c9f0aa] `editor`: LLM call failed for 50777765: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [8db4c4abd1fc] `editor`: LLM call failed for 50780204: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [e8c314d0cea4] `editor`: LLM call failed for 50780836: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [2c8ce8a0dc6a] `editor`: LLM call failed for 50755200: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [56f97a915f10] `editor`: LLM call failed for 50722008: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [db8c2984f49c] `editor`: LLM call failed for 50781297: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [e4e66c64f040] `editor`: LLM call failed for 50783316: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [b714cd3920f9] `editor`: LLM call failed for 50788769: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [19d8f4e62912] `editor`: LLM call failed for 50779419: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [0e6d1112ae99] `editor`: LLM call failed for 50785772: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [36987156f45b] `editor`: LLM call failed for 50787332: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [4639969ae845] `editor`: LLM call failed for 50785014: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [9930b8e3ca83] `editor`: LLM call failed for 50784058: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [f1bfc92a847f] `editor`: LLM call failed for 50716851: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [7af7375cbb7c] `editor`: LLM call failed for 50783703: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [b68d3a63e5a6] `editor`: LLM call failed for 50784883: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
+
+- [7b15d41778de] `extractor`: bot-blocked (403): https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ (first seen 2026-12-07)
+
+- [772d595452fe] `extractor`: bot-blocked (403): https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html (first seen 2026-12-07)
+
+- [f5115255647f] `extractor`: bot-blocked (403): https://matthewleighton.substack.com/p/how-hot-are-mitochondria (first seen 2026-12-07)
+
 - [1d37d35981e7] `editor`: LLM call failed for 50713045: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
 
 - [25ffc2ca6716] `editor`: LLM call failed for 50763084: ANTHROPIC_API_KEY is not set (first seen 2026-12-06)
