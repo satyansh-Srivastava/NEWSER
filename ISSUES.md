@@ -30,6 +30,70 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [08a290953abc] `editor`: LLM call failed for 50788570: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [704ae66674b9] `editor`: LLM call failed for 50789142: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [a8de8cde8154] `editor`: LLM call failed for 50788025: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [4bc794e569f4] `editor`: LLM call failed for 50787943: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [4dc44be37cf2] `editor`: LLM call failed for 50790743: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [1254e850b0ca] `editor`: LLM call failed for 50790598: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [f6a0410c24f8] `editor`: LLM call failed for 50753954: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [da3721cbc506] `editor`: LLM call failed for 50760568: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [7ec7362d2d63] `editor`: LLM call failed for 50797207: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [7e093fdf1413] `editor`: LLM call failed for 50792109: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [513f1b980b7a] `editor`: LLM call failed for 50790663: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [e3440c0ce067] `editor`: LLM call failed for 50795410: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [7cf14d448268] `editor`: LLM call failed for 50795676: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [f72671be87c2] `editor`: LLM call failed for 50792971: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [42ad27a1bd90] `editor`: LLM call failed for 50794739: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [7b85098f121a] `editor`: LLM call failed for 50792816: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [b511f8b227b6] `editor`: LLM call failed for 50797440: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [b8019047800d] `editor`: LLM call failed for 50793627: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [d61e8ecb7659] `editor`: LLM call failed for 50799662: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [92096c520cbd] `editor`: LLM call failed for 50800830: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [c2759cba7df1] `editor`: LLM call failed for 50796504: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [895a2311c95b] `editor`: LLM call failed for 50797510: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [a2d182c5e7a7] `editor`: LLM call failed for 50799160: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [a328a6b416e2] `editor`: LLM call failed for 50793983: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [377399159947] `editor`: LLM call failed for 50803268: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [6f73d9c7c445] `editor`: LLM call failed for 50800677: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [7101e68482a4] `editor`: LLM call failed for 50797973: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [830720c7655a] `editor`: LLM call failed for 50798828: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
+
+- [187d45f58c14] `extractor`: HTTP 401 for https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ (first seen 2026-12-08)
+
+- [c296a0a930da] `extractor`: bot-blocked (403): https://www.math.ias.edu/~bhatt/resolutions/index.html (first seen 2026-12-08)
+
+- [fad006632a4c] `extractor`: bot-blocked (403): https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2 (first seen 2026-12-08)
+
+- [eb0ec971e0fd] `extractor`: bot-block page detected: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap (first seen 2026-12-08)
+
 - [ccea3ae2bfa7] `editor`: LLM call failed for 50756452: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
 
 - [02350bb49379] `editor`: LLM call failed for 50770896: ANTHROPIC_API_KEY is not set (first seen 2026-12-07)
