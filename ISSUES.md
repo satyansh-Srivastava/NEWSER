@@ -30,6 +30,50 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [c8be6ebf3778] `editor`: LLM call failed for 50812001: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [0a55fd0f26ef] `editor`: LLM call failed for 50810194: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [3bfb76931de2] `editor`: LLM call failed for 50796259: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [0fae1143e391] `editor`: LLM call failed for 50809372: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [d4746e923c13] `editor`: LLM call failed for 50802204: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [7ab7fa23c532] `editor`: LLM call failed for 50805617: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [d1822c9cdc3a] `editor`: LLM call failed for 50803168: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [36a4fc8c7ce4] `editor`: LLM call failed for 50810573: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [88ada0fe35c6] `editor`: LLM call failed for 50810882: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [56a79e019939] `editor`: LLM call failed for 50807594: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [077ba28cbd4f] `editor`: LLM call failed for 50813672: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [7f0b50403007] `editor`: LLM call failed for 50806994: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [52b79bbd861f] `editor`: LLM call failed for 50809071: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [e2ada4a7793f] `editor`: LLM call failed for 50808749: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [8320c1ba80d6] `editor`: LLM call failed for 50810899: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [f5fd9d5409bf] `editor`: LLM call failed for 50813095: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [faf07f0dfe89] `editor`: LLM call failed for 50818064: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [3480afa00591] `editor`: LLM call failed for 50810966: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
+
+- [7fdd74f5d486] `extractor`: bot-blocked (403): https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned (first seen 2026-12-09)
+
+- [9c9e694479eb] `extractor`: bot-blocked (403): https://www.science.org/content/blog-post/after-lead-detonation-iowa (first seen 2026-12-09)
+
+- [e708eff3cd99] `extractor`: bot-block page detected: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ (first seen 2026-12-09)
+
+- [b395d0c9bbf8] `extractor`: HTTP 429 for https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price (first seen 2026-12-09)
+
 - [08a290953abc] `editor`: LLM call failed for 50788570: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
 
 - [704ae66674b9] `editor`: LLM call failed for 50789142: ANTHROPIC_API_KEY is not set (first seen 2026-12-08)
