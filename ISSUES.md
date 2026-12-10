@@ -30,6 +30,74 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [436a2dbb3a5f] `editor`: LLM call failed for 50811208: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [8f79fb47296b] `editor`: LLM call failed for 50804628: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [1c795f4bbe06] `editor`: LLM call failed for 50825765: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [7b21e81e01ad] `editor`: LLM call failed for 50773150: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [0053ef8868c2] `editor`: LLM call failed for 50811663: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [5b4c24752537] `editor`: LLM call failed for 50771154: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [7940acbf0c2d] `editor`: LLM call failed for 50825328: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [bb8700cd2021] `editor`: LLM call failed for 50812260: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [5e4fc38be9a1] `editor`: LLM call failed for 50745221: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [5ef4b83141dc] `editor`: LLM call failed for 50814250: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [01b185e3a102] `editor`: LLM call failed for 50822944: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [e068870a85d6] `editor`: LLM call failed for 50818230: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [5c1aa99f19bb] `editor`: LLM call failed for 50818663: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [2f3aa5be72ab] `editor`: LLM call failed for 50828791: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [e85037c7b077] `editor`: LLM call failed for 50826435: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [5e5bfc19e48e] `editor`: LLM call failed for 50780575: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [7f19c371dbfc] `editor`: LLM call failed for 50825254: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [f6feb69d2419] `editor`: LLM call failed for 50826406: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [9337f7fda9fb] `editor`: LLM call failed for 50828924: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [3b4dac815bf2] `editor`: LLM call failed for 50827884: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [632717d328da] `editor`: LLM call failed for 50822639: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [337df1183346] `editor`: LLM call failed for 50826766: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [9fcb897d4a98] `editor`: LLM call failed for 50822139: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [1a661bb5fe52] `editor`: LLM call failed for 50833479: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [c3c3c04e979c] `editor`: LLM call failed for 50823377: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [d5cf7bee69be] `editor`: LLM call failed for 50827147: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [bf6420d2cef2] `editor`: LLM call failed for 50820868: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [6defa2826524] `editor`: LLM call failed for 50826306: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [b77c5d875cb6] `editor`: LLM call failed for 50832741: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [e3e6bbe97416] `editor`: LLM call failed for 50833569: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [8c464221fd6b] `editor`: LLM call failed for 50829167: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
+
+- [3a7021b614a3] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=50805617 (first seen 2026-12-10)
+
+- [dbdb6e4a8425] `extractor`: bot-block page detected: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ (first seen 2026-12-10)
+
+- [04404e800e11] `extractor`: bot-blocked (403): https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce (first seen 2026-12-10)
+
 - [c8be6ebf3778] `editor`: LLM call failed for 50812001: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
 
 - [0a55fd0f26ef] `editor`: LLM call failed for 50810194: ANTHROPIC_API_KEY is not set (first seen 2026-12-09)
