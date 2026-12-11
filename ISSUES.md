@@ -30,6 +30,66 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [89d4bc3bba4a] `editor`: LLM call failed for 50831834: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [37fab9344e99] `editor`: LLM call failed for 50831882: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [7d1f08410e3d] `editor`: LLM call failed for 50807851: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [ae9f0ae8c4f7] `editor`: LLM call failed for 50835942: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [3a6e343df8a0] `editor`: LLM call failed for 50844068: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [9248426a413c] `editor`: LLM call failed for 50837118: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [4e1fd97327c7] `editor`: LLM call failed for 50835309: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [3da88d8d0f6f] `editor`: LLM call failed for 50831338: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [bd7ea2f7cf1f] `editor`: LLM call failed for 50837317: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [0469b18d09e5] `editor`: LLM call failed for 50821619: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [6065f6083e86] `editor`: LLM call failed for 50843242: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [d437298a8f62] `editor`: LLM call failed for 50817238: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [f4143c1f65c6] `editor`: LLM call failed for 50837516: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [e32705159010] `editor`: LLM call failed for 50838361: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [2131356b2cda] `editor`: LLM call failed for 50842801: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [9b6e54e167e1] `editor`: LLM call failed for 50823234: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [83621d40b56e] `editor`: LLM call failed for 50843120: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [a85839717a11] `editor`: LLM call failed for 50847856: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [bcafff913c12] `editor`: LLM call failed for 50843876: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [aa46c8ea67a6] `editor`: LLM call failed for 50842081: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [ccfcc27f16e5] `editor`: LLM call failed for 50844197: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [d973994107ef] `editor`: LLM call failed for 50841026: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [1cc4856c3846] `editor`: LLM call failed for 50836606: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [4b404f67d0af] `editor`: LLM call failed for 50843521: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [0e8dfce00fe2] `editor`: LLM call failed for 50848787: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [e57776c44319] `editor`: LLM call failed for 50843712: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [f02dbc8050c1] `editor`: LLM call failed for 50847550: ANTHROPIC_API_KEY is not set (first seen 2026-12-11)
+
+- [e0ce94ca3384] `extractor`: bot-blocked (403): https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/ (first seen 2026-12-11)
+
+- [a10325b75825] `extractor`: bot-block page detected: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ (first seen 2026-12-11)
+
+- [4236eff8545b] `extractor`: bot-block page detected: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care (first seen 2026-12-11)
+
 - [436a2dbb3a5f] `editor`: LLM call failed for 50811208: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
 
 - [8f79fb47296b] `editor`: LLM call failed for 50804628: ANTHROPIC_API_KEY is not set (first seen 2026-12-10)
