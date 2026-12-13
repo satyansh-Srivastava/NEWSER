@@ -30,6 +30,42 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [f7d25f9aee00] `editor`: LLM call failed for 50825488: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [81b98664b5dd] `editor`: LLM call failed for 50864434: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [31c7abaacdea] `editor`: LLM call failed for 50862859: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [ee83b7897f30] `editor`: LLM call failed for 50864336: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [e12e49809cd3] `editor`: LLM call failed for 50867211: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [4572330ca7be] `editor`: LLM call failed for 50867581: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [3593ff4d923b] `editor`: LLM call failed for 50871734: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [d8b6c563d12b] `editor`: LLM call failed for 50861722: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [a2b3a0096d62] `editor`: LLM call failed for 50867875: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [524a7e26fdb5] `editor`: LLM call failed for 50865757: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [02a2afd625e0] `editor`: LLM call failed for 50869171: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [40836c25ae22] `editor`: LLM call failed for 50867196: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [56ff509e0646] `editor`: LLM call failed for 50870018: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
+
+- [1ef21a6d9829] `extractor`: HTTP 429 for https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion (first seen 2026-12-13)
+
+- [4c046bf46449] `extractor`: empty body extracted: https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/ (first seen 2026-12-13)
+
+- [ae0d039ccea8] `extractor`: bot-blocked (403): https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold (first seen 2026-12-13)
+
+- [bcbbdc7f18cb] `extractor`: failed to fetch https://www.danshapiro.com/blog/2026/12/search-smuggling/: HTTPSConnectionPool(host='www.danshapiro.com', port=443): Max retries exceeded with url: /blog/2026/12/search-smuggling/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.danshapiro.com', port=443) at 0x72fcaac8d950>, 'Connection to www.danshapiro.com timed out. (connect timeout=15)')) (first seen 2026-12-13)
+
+- [54f36e5d8616] `extractor`: failed to fetch https://math.mit.edu/~drew/erh/: HTTPSConnectionPool(host='math.mit.edu', port=443): Max retries exceeded with url: /~drew/erh/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='math.mit.edu', port=443) at 0x72fcab44ec90>, 'Connection to math.mit.edu timed out. (connect timeout=15)')) (first seen 2026-12-13)
+
 - [468239027c5c] `editor`: LLM call failed for 50856029: ANTHROPIC_API_KEY is not set (first seen 2026-12-12)
 
 - [72117855cd82] `editor`: LLM call failed for 50856923: ANTHROPIC_API_KEY is not set (first seen 2026-12-12)
