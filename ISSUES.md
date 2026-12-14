@@ -30,6 +30,62 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [0a71f866f206] `editor`: LLM call failed for 50866224: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [ae647c0c1f1a] `editor`: LLM call failed for 50871407: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [83b42558e097] `editor`: LLM call failed for 50865101: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [2580abd633cb] `editor`: LLM call failed for 50873078: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [36a2958a8a16] `editor`: LLM call failed for 50870672: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [c97fd34f8d7b] `editor`: LLM call failed for 50874752: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [4531ef9ddc2a] `editor`: LLM call failed for 50875205: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [0764212a0755] `editor`: LLM call failed for 50880412: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [9046cd9c0bdf] `editor`: LLM call failed for 50872798: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [aa602e4ae3cf] `editor`: LLM call failed for 50879862: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [27f8e1ca4979] `editor`: LLM call failed for 50876782: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [f379611cb0df] `editor`: LLM call failed for 50883369: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [381387b73ee5] `editor`: LLM call failed for 50877748: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [49c52654e516] `editor`: LLM call failed for 50872677: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [d32f4844ae54] `editor`: LLM call failed for 50876644: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [20797c13c989] `editor`: LLM call failed for 50880426: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [1bd40db6c618] `editor`: LLM call failed for 50876802: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [e44200af8b0e] `editor`: LLM call failed for 50876124: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [8d8e7388b5b9] `editor`: LLM call failed for 50879762: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [cfc3d3a46680] `editor`: LLM call failed for 50880229: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [48abdc857155] `editor`: LLM call failed for 50882876: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [4fba103b88f2] `editor`: LLM call failed for 50839932: ANTHROPIC_API_KEY is not set (first seen 2026-12-14)
+
+- [19ece625c0e1] `extractor`: HTTP 401 for https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98 (first seen 2026-12-14)
+
+- [f2df5423cbf5] `extractor`: failed to fetch https://openface.co/: HTTPSConnectionPool(host='openface.co', port=443): Read timed out. (read timeout=15) (first seen 2026-12-14)
+
+- [b43802acf8a3] `extractor`: failed to fetch https://www.danshapiro.com/blog/2026/12/search-smuggling/: HTTPSConnectionPool(host='www.danshapiro.com', port=443): Max retries exceeded with url: /blog/2026/12/search-smuggling/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.danshapiro.com', port=443) at 0x7f4f862eccd0>, 'Connection to www.danshapiro.com timed out. (connect timeout=15)')) (first seen 2026-12-14)
+
+- [b39b15a7fd88] `extractor`: HTTP 509 for https://iforgot.apple.com/ (first seen 2026-12-14)
+
+- [e5c4de48dbe3] `extractor`: empty body extracted: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ (first seen 2026-12-14)
+
+- [f66f9db58881] `extractor`: bot-blocked (403): https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ (first seen 2026-12-14)
+
 - [f7d25f9aee00] `editor`: LLM call failed for 50825488: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
 
 - [81b98664b5dd] `editor`: LLM call failed for 50864434: ANTHROPIC_API_KEY is not set (first seen 2026-12-13)
