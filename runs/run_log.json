@@ -59182,5 +59182,581 @@
     "item_id": "50843521",
     "severity": "warning",
     "signature": "4b404f67d0af"
+  },
+  {
+    "ts": "2026-12-15T16:18:38.558192+00:00",
+    "component": "scraper.reddit",
+    "message": "Error - Unreachable r/artificial: 403 Client Error: Blocked for url: https://www.reddit.com/r/artificial/hot.json?limit=50",
+    "item_id": null,
+    "severity": "warning",
+    "signature": "5587b61e54d7"
+  },
+  {
+    "ts": "2026-12-15T16:18:38.686409+00:00",
+    "component": "scraper.reddit",
+    "message": "Error - Unreachable r/MachineLearning: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/hot.json?limit=50",
+    "item_id": null,
+    "severity": "warning",
+    "signature": "5a75b15b8044"
+  },
+  {
+    "ts": "2026-12-15T16:18:38.809547+00:00",
+    "component": "scraper.reddit",
+    "message": "Error - Unreachable r/SaaS: 403 Client Error: Blocked for url: https://www.reddit.com/r/SaaS/hot.json?limit=50",
+    "item_id": null,
+    "severity": "warning",
+    "signature": "99d095ddd6bd"
+  },
+  {
+    "ts": "2026-12-15T16:19:07.013762+00:00",
+    "component": "extractor",
+    "message": "HTTP 509 for https://iforgot.apple.com/",
+    "item_id": "50875702",
+    "severity": "warning",
+    "signature": "b39b15a7fd88"
+  },
+  {
+    "ts": "2026-12-15T16:19:14.811709+00:00",
+    "component": "extractor",
+    "message": "bot-blocked (403): https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "item_id": "50869724",
+    "severity": "warning",
+    "signature": "f66f9db58881"
+  },
+  {
+    "ts": "2026-12-15T16:19:19.839890+00:00",
+    "component": "extractor",
+    "message": "empty body extracted: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "item_id": "50883914",
+    "severity": "warning",
+    "signature": "e5c4de48dbe3"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.087346+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50896804: ANTHROPIC_API_KEY is not set",
+    "item_id": "50896804",
+    "severity": "warning",
+    "signature": "0426ed351653"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.122704+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50854178: ANTHROPIC_API_KEY is not set",
+    "item_id": "50854178",
+    "severity": "warning",
+    "signature": "2f2297a30fa4"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.157292+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50895017: ANTHROPIC_API_KEY is not set",
+    "item_id": "50895017",
+    "severity": "warning",
+    "signature": "74408801a18a"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.192111+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50895419: ANTHROPIC_API_KEY is not set",
+    "item_id": "50895419",
+    "severity": "warning",
+    "signature": "2a7e9c272340"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.226621+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50899404: ANTHROPIC_API_KEY is not set",
+    "item_id": "50899404",
+    "severity": "warning",
+    "signature": "7c92cc98619a"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.261432+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50889013: ANTHROPIC_API_KEY is not set",
+    "item_id": "50889013",
+    "severity": "warning",
+    "signature": "dddce1bbe1c3"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.296059+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50903585: ANTHROPIC_API_KEY is not set",
+    "item_id": "50903585",
+    "severity": "warning",
+    "signature": "4294e5da8264"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.580671+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50895210: ANTHROPIC_API_KEY is not set",
+    "item_id": "50895210",
+    "severity": "warning",
+    "signature": "a363f602ea08"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.615496+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50893169: ANTHROPIC_API_KEY is not set",
+    "item_id": "50893169",
+    "severity": "warning",
+    "signature": "d850e944bfcf"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.650101+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50894248: ANTHROPIC_API_KEY is not set",
+    "item_id": "50894248",
+    "severity": "warning",
+    "signature": "3d887c32f479"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.764264+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50889233: ANTHROPIC_API_KEY is not set",
+    "item_id": "50889233",
+    "severity": "warning",
+    "signature": "c2465ff7364e"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.799606+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50897197: ANTHROPIC_API_KEY is not set",
+    "item_id": "50897197",
+    "severity": "warning",
+    "signature": "798f817c176c"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.834932+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50894420: ANTHROPIC_API_KEY is not set",
+    "item_id": "50894420",
+    "severity": "warning",
+    "signature": "fc2de5a296c4"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.870217+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50893962: ANTHROPIC_API_KEY is not set",
+    "item_id": "50893962",
+    "severity": "warning",
+    "signature": "81b05b9cd656"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.905134+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50891222: ANTHROPIC_API_KEY is not set",
+    "item_id": "50891222",
+    "severity": "warning",
+    "signature": "ae49f3b5a1b7"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.941080+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50894458: ANTHROPIC_API_KEY is not set",
+    "item_id": "50894458",
+    "severity": "warning",
+    "signature": "521be4bcd48e"
+  },
+  {
+    "ts": "2026-12-15T16:19:24.976000+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50892557: ANTHROPIC_API_KEY is not set",
+    "item_id": "50892557",
+    "severity": "warning",
+    "signature": "4cef91c8d2f6"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.010862+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50893491: ANTHROPIC_API_KEY is not set",
+    "item_id": "50893491",
+    "severity": "warning",
+    "signature": "60f31d1a7ed1"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.046108+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50893397: ANTHROPIC_API_KEY is not set",
+    "item_id": "50893397",
+    "severity": "warning",
+    "signature": "ed6b1968cb65"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.081143+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50894740: ANTHROPIC_API_KEY is not set",
+    "item_id": "50894740",
+    "severity": "warning",
+    "signature": "694647245850"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.116327+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50890140: ANTHROPIC_API_KEY is not set",
+    "item_id": "50890140",
+    "severity": "warning",
+    "signature": "0e922bca6867"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.151923+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50891230: ANTHROPIC_API_KEY is not set",
+    "item_id": "50891230",
+    "severity": "warning",
+    "signature": "beef5d4d843f"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.187858+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50892409: ANTHROPIC_API_KEY is not set",
+    "item_id": "50892409",
+    "severity": "warning",
+    "signature": "388a57ff5c1c"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.223722+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50888574: ANTHROPIC_API_KEY is not set",
+    "item_id": "50888574",
+    "severity": "warning",
+    "signature": "8b4efa16e052"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.259340+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50888073: ANTHROPIC_API_KEY is not set",
+    "item_id": "50888073",
+    "severity": "warning",
+    "signature": "ace2a8df4869"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.295096+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50861500: ANTHROPIC_API_KEY is not set",
+    "item_id": "50861500",
+    "severity": "warning",
+    "signature": "1884893f1b39"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.329523+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50882876: ANTHROPIC_API_KEY is not set",
+    "item_id": "50882876",
+    "severity": "warning",
+    "signature": "48abdc857155"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.363784+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50880229: ANTHROPIC_API_KEY is not set",
+    "item_id": "50880229",
+    "severity": "warning",
+    "signature": "cfc3d3a46680"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.401805+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50890747: ANTHROPIC_API_KEY is not set",
+    "item_id": "50890747",
+    "severity": "warning",
+    "signature": "bae7af3632c9"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.437455+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50872798: ANTHROPIC_API_KEY is not set",
+    "item_id": "50872798",
+    "severity": "warning",
+    "signature": "9046cd9c0bdf"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.471765+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50876124: ANTHROPIC_API_KEY is not set",
+    "item_id": "50876124",
+    "severity": "warning",
+    "signature": "e44200af8b0e"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.506213+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50880426: ANTHROPIC_API_KEY is not set",
+    "item_id": "50880426",
+    "severity": "warning",
+    "signature": "20797c13c989"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.541552+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50839932: ANTHROPIC_API_KEY is not set",
+    "item_id": "50839932",
+    "severity": "warning",
+    "signature": "4fba103b88f2"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.576606+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50876802: ANTHROPIC_API_KEY is not set",
+    "item_id": "50876802",
+    "severity": "warning",
+    "signature": "1bd40db6c618"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.611412+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50879862: ANTHROPIC_API_KEY is not set",
+    "item_id": "50879862",
+    "severity": "warning",
+    "signature": "aa602e4ae3cf"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.645829+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50870018: ANTHROPIC_API_KEY is not set",
+    "item_id": "50870018",
+    "severity": "warning",
+    "signature": "56ff509e0646"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.680122+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50876644: ANTHROPIC_API_KEY is not set",
+    "item_id": "50876644",
+    "severity": "warning",
+    "signature": "d32f4844ae54"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.714968+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50852427: ANTHROPIC_API_KEY is not set",
+    "item_id": "50852427",
+    "severity": "warning",
+    "signature": "fa150c969fba"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.749719+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50857431: ANTHROPIC_API_KEY is not set",
+    "item_id": "50857431",
+    "severity": "warning",
+    "signature": "f4025d90f497"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.784139+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50872883: ANTHROPIC_API_KEY is not set",
+    "item_id": "50872883",
+    "severity": "warning",
+    "signature": "68f120ae8df3"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.819695+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50854703: ANTHROPIC_API_KEY is not set",
+    "item_id": "50854703",
+    "severity": "warning",
+    "signature": "180992049db6"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.855178+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50872677: ANTHROPIC_API_KEY is not set",
+    "item_id": "50872677",
+    "severity": "warning",
+    "signature": "49c52654e516"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.890015+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50870672: ANTHROPIC_API_KEY is not set",
+    "item_id": "50870672",
+    "severity": "warning",
+    "signature": "36a2958a8a16"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.924634+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50848787: ANTHROPIC_API_KEY is not set",
+    "item_id": "50848787",
+    "severity": "warning",
+    "signature": "0e8dfce00fe2"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.959454+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50872748: ANTHROPIC_API_KEY is not set",
+    "item_id": "50872748",
+    "severity": "warning",
+    "signature": "72309613c35b"
+  },
+  {
+    "ts": "2026-12-15T16:19:25.994701+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50879762: ANTHROPIC_API_KEY is not set",
+    "item_id": "50879762",
+    "severity": "warning",
+    "signature": "8d8e7388b5b9"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.029600+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50869171: ANTHROPIC_API_KEY is not set",
+    "item_id": "50869171",
+    "severity": "warning",
+    "signature": "02a2afd625e0"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.064364+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50876782: ANTHROPIC_API_KEY is not set",
+    "item_id": "50876782",
+    "severity": "warning",
+    "signature": "27f8e1ca4979"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.098909+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50875205: ANTHROPIC_API_KEY is not set",
+    "item_id": "50875205",
+    "severity": "warning",
+    "signature": "4531ef9ddc2a"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.135207+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50867875: ANTHROPIC_API_KEY is not set",
+    "item_id": "50867875",
+    "severity": "warning",
+    "signature": "a2b3a0096d62"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.170175+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50877748: ANTHROPIC_API_KEY is not set",
+    "item_id": "50877748",
+    "severity": "warning",
+    "signature": "381387b73ee5"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.205016+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50865101: ANTHROPIC_API_KEY is not set",
+    "item_id": "50865101",
+    "severity": "warning",
+    "signature": "83b42558e097"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.239776+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50863065: ANTHROPIC_API_KEY is not set",
+    "item_id": "50863065",
+    "severity": "warning",
+    "signature": "9d9d59b996d8"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.275632+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50881180: ANTHROPIC_API_KEY is not set",
+    "item_id": "50881180",
+    "severity": "warning",
+    "signature": "63bb774c989a"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.311145+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50865757: ANTHROPIC_API_KEY is not set",
+    "item_id": "50865757",
+    "severity": "warning",
+    "signature": "524a7e26fdb5"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.346562+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50883369: ANTHROPIC_API_KEY is not set",
+    "item_id": "50883369",
+    "severity": "warning",
+    "signature": "f379611cb0df"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.381426+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50874752: ANTHROPIC_API_KEY is not set",
+    "item_id": "50874752",
+    "severity": "warning",
+    "signature": "c97fd34f8d7b"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.416624+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50873078: ANTHROPIC_API_KEY is not set",
+    "item_id": "50873078",
+    "severity": "warning",
+    "signature": "2580abd633cb"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.451961+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50851402: ANTHROPIC_API_KEY is not set",
+    "item_id": "50851402",
+    "severity": "warning",
+    "signature": "23b5fbb26dca"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.488436+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50850418: ANTHROPIC_API_KEY is not set",
+    "item_id": "50850418",
+    "severity": "warning",
+    "signature": "1d2e01db057e"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.523073+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50867196: ANTHROPIC_API_KEY is not set",
+    "item_id": "50867196",
+    "severity": "warning",
+    "signature": "40836c25ae22"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.558814+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50880412: ANTHROPIC_API_KEY is not set",
+    "item_id": "50880412",
+    "severity": "warning",
+    "signature": "0764212a0755"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.593198+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50871407: ANTHROPIC_API_KEY is not set",
+    "item_id": "50871407",
+    "severity": "warning",
+    "signature": "ae647c0c1f1a"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.628057+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50855968: ANTHROPIC_API_KEY is not set",
+    "item_id": "50855968",
+    "severity": "warning",
+    "signature": "a5c88c58fe1a"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.663366+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50856392: ANTHROPIC_API_KEY is not set",
+    "item_id": "50856392",
+    "severity": "warning",
+    "signature": "4ce00fe1d3e0"
+  },
+  {
+    "ts": "2026-12-15T16:19:26.698443+00:00",
+    "component": "editor",
+    "message": "LLM call failed for 50866224: ANTHROPIC_API_KEY is not set",
+    "item_id": "50866224",
+    "severity": "warning",
+    "signature": "0a71f866f206"
   }
 ]
