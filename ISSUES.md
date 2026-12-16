@@ -30,6 +30,40 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [d7001bd05553] `editor`: LLM call failed for 50899866: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [d06407b007e9] `editor`: LLM call failed for 50906352: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [d76d47d61231] `editor`: LLM call failed for 50906074: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [477e547a7bf3] `editor`: LLM call failed for 50906148: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [78e40083feef] `editor`: LLM call failed for 50908326: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [d002892e9fe3] `editor`: LLM call failed for 50911359: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [55c1aa295fac] `editor`: LLM call failed for 50906767: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [000ec218a491] `editor`: LLM call failed for 50905666: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [d29190eee6f1] `editor`: LLM call failed for 50910525: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [e3f70d24ee55] `editor`: LLM call failed for 50914441: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [ebe4bb2faf48] `editor`: LLM call failed for 50911482: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [8a90e4723e30] `editor`: LLM call failed for 50909348: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [1c0a377a2b5a] `editor`: LLM call failed for 50906571: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [e360db33d731] `editor`: LLM call failed for 50912948: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
+
+- [8ee9dd924a2c] `extractor`: bot-block page detected: https://news.ycombinator.com/item?id=50910683 (first seen 2026-12-16)
+
+- [f1ead5486660] `extractor`: bot-block page detected: https://openintelligence.foundation/protect-open-models/ (first seen 2026-12-16)
+
+- [755827e9a926] `extractor`: bot-blocked (403): https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved (first seen 2026-12-16)
+
 - [23b5fbb26dca] `editor`: LLM call failed for 50851402: ANTHROPIC_API_KEY is not set (first seen 2026-12-15)
 
 - [63bb774c989a] `editor`: LLM call failed for 50881180: ANTHROPIC_API_KEY is not set (first seen 2026-12-15)
