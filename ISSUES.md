@@ -30,6 +30,54 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [9c169a28d8df] `editor`: LLM call failed for 50889591: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [7d7d997d08ce] `editor`: LLM call failed for 50912733: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [8416caa97bb1] `editor`: LLM call failed for 50914594: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [facf64a5ae3b] `editor`: LLM call failed for 50922254: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [c4b22e1bbd33] `editor`: LLM call failed for 50873515: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [cb7ad54c37ef] `editor`: LLM call failed for 50924121: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [86be310fcbe7] `editor`: LLM call failed for 50917360: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [8a96511ae280] `editor`: LLM call failed for 50919789: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [732c4efdf645] `editor`: LLM call failed for 50918356: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [6b0b9efcc019] `editor`: LLM call failed for 50921788: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [15f30224c0f3] `editor`: LLM call failed for 50921547: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [65d75cf75dcc] `editor`: LLM call failed for 50927814: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [06c898e109e0] `editor`: LLM call failed for 50920909: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [e39f5418d2ff] `editor`: LLM call failed for 50925154: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [08c54d55b003] `editor`: LLM call failed for 50921804: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [bfa16b3f41b4] `editor`: LLM call failed for 50920167: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [faac9e430bb7] `editor`: LLM call failed for 50923985: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [6e0dc4138f5c] `editor`: LLM call failed for 50925298: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [838b1fa23ae6] `editor`: LLM call failed for 50927980: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [141eabfb5179] `editor`: LLM call failed for 50924548: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [35f7b3364be8] `editor`: LLM call failed for 50924202: ANTHROPIC_API_KEY is not set (first seen 2026-12-17)
+
+- [cde56cd26e84] `extractor`: bot-blocked (403): https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b (first seen 2026-12-17)
+
+- [e90ea3c1c1c9] `extractor`: bot-blocked (403): https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ (first seen 2026-12-17)
+
+- [fcc952264861] `extractor`: HTTP 401 for https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ (first seen 2026-12-17)
+
 - [d7001bd05553] `editor`: LLM call failed for 50899866: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
 
 - [d06407b007e9] `editor`: LLM call failed for 50906352: ANTHROPIC_API_KEY is not set (first seen 2026-12-16)
