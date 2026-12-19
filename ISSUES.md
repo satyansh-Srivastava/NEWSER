@@ -30,6 +30,70 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [4aefe19d6e3c] `editor`: LLM call failed for 50950460: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [46273e00ea83] `editor`: LLM call failed for 50926093: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [f7113f80d1ff] `editor`: LLM call failed for 50950493: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [dfd96011c7ab] `editor`: LLM call failed for 50938897: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [f53de3abe769] `editor`: LLM call failed for 50937027: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [cf167008e333] `editor`: LLM call failed for 50945279: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [43d53e66e3ed] `editor`: LLM call failed for 50942178: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [4dc5aafa7e7c] `editor`: LLM call failed for 50935913: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [38ac4ddece80] `editor`: LLM call failed for 50931799: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [4ca8a7f104ca] `editor`: LLM call failed for 50944080: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [6be71d865e86] `editor`: LLM call failed for 50947359: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [6c5505c14106] `editor`: LLM call failed for 50946561: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [f63ce25f1ff6] `editor`: LLM call failed for 50947153: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [90326dca2ef8] `editor`: LLM call failed for 50951711: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [70bdfd152865] `editor`: LLM call failed for 50947421: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [91f730cf6c9f] `editor`: LLM call failed for 50950000: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [d90316be70e1] `editor`: LLM call failed for 50951237: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [9c56df3c1759] `editor`: LLM call failed for 50950472: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [5e6a72008066] `editor`: LLM call failed for 50955223: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [1326f12dc636] `editor`: LLM call failed for 50951802: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [ad7ea4643909] `editor`: LLM call failed for 50948647: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [b48baefd039a] `editor`: LLM call failed for 50953587: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [d25a2ab3dff3] `editor`: LLM call failed for 50953345: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [abca209d1010] `editor`: LLM call failed for 50953208: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [1aaea71a8c88] `editor`: LLM call failed for 50957517: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [d9d84fc1a418] `editor`: LLM call failed for 50957123: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [0f120b8f9a61] `editor`: LLM call failed for 50954980: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [5d7f05bc7a1e] `editor`: LLM call failed for 50956530: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [5b0c8a788b1f] `editor`: LLM call failed for 50957790: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [c220ce95618e] `editor`: LLM call failed for 50955002: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [5bc067a6229a] `editor`: LLM call failed for 50958822: ANTHROPIC_API_KEY is not set (first seen 2026-12-19)
+
+- [62d67e0285f3] `extractor`: HTTP 401 for https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ (first seen 2026-12-19)
+
 - [7b4f5c83177e] `editor`: LLM call failed for 50906026: ANTHROPIC_API_KEY is not set (first seen 2026-12-18)
 
 - [ca039e40de2a] `editor`: LLM call failed for 50921838: ANTHROPIC_API_KEY is not set (first seen 2026-12-18)
