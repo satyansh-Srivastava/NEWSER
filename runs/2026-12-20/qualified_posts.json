@@ -1,0 +1,792 @@
+[
+  {
+    "id": "50966598",
+    "source": "hackernews",
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc",
+    "score": 1670,
+    "comments": 407,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.574614+00:00"
+  },
+  {
+    "id": "50971112",
+    "source": "hackernews",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "score": 362,
+    "comments": 185,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.577458+00:00"
+  },
+  {
+    "id": "50968353",
+    "source": "hackernews",
+    "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "score": 1055,
+    "comments": 355,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.585751+00:00"
+  },
+  {
+    "id": "50965083",
+    "source": "hackernews",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "score": 1999,
+    "comments": 705,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.595632+00:00"
+  },
+  {
+    "id": "50965782",
+    "source": "hackernews",
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "score": 262,
+    "comments": 243,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.599333+00:00"
+  },
+  {
+    "id": "50962809",
+    "source": "hackernews",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "score": 1087,
+    "comments": 328,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.671672+00:00"
+  },
+  {
+    "id": "50968901",
+    "source": "hackernews",
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "url": "https://news.ycombinator.com/item?id=50968901",
+    "score": 414,
+    "comments": 74,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.671698+00:00"
+  },
+  {
+    "id": "50961089",
+    "source": "hackernews",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "score": 288,
+    "comments": 41,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.757901+00:00"
+  },
+  {
+    "id": "50919853",
+    "source": "hackernews",
+    "title": "The Missing IBM Slides",
+    "url": "https://mylesmarino.com/posts/ibm",
+    "score": 214,
+    "comments": 23,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.791581+00:00"
+  },
+  {
+    "id": "50928555",
+    "source": "hackernews",
+    "title": "UWS woman still lives with 2 turtles she saved from soup in 1975",
+    "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+    "score": 285,
+    "comments": 159,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.793448+00:00"
+  },
+  {
+    "id": "50955002",
+    "source": "hackernews",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "score": 1437,
+    "comments": 381,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.800966+00:00"
+  },
+  {
+    "id": "50964784",
+    "source": "hackernews",
+    "title": "The wastefulness of tech",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "score": 413,
+    "comments": 276,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.800983+00:00"
+  },
+  {
+    "id": "50960937",
+    "source": "hackernews",
+    "title": "Ask HN: How can one help improve open models?",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "score": 399,
+    "comments": 154,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.800992+00:00"
+  },
+  {
+    "id": "50960304",
+    "source": "hackernews",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "score": 757,
+    "comments": 771,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.802808+00:00"
+  },
+  {
+    "id": "50950000",
+    "source": "hackernews",
+    "title": "IP address retention by ISPs approved in Germany",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "score": 483,
+    "comments": 386,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.840993+00:00"
+  },
+  {
+    "id": "50950472",
+    "source": "hackernews",
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "url": "https://news.ycombinator.com/item?id=50950472",
+    "score": 369,
+    "comments": 170,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.845354+00:00"
+  },
+  {
+    "id": "50957517",
+    "source": "hackernews",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "score": 743,
+    "comments": 232,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.845368+00:00"
+  },
+  {
+    "id": "50953208",
+    "source": "hackernews",
+    "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "score": 471,
+    "comments": 208,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.863967+00:00"
+  },
+  {
+    "id": "50958822",
+    "source": "hackernews",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "score": 563,
+    "comments": 148,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.865358+00:00"
+  },
+  {
+    "id": "50970379",
+    "source": "hackernews",
+    "title": "Cancel Claude and Keep AI Research Open",
+    "url": "https://dumpclaude.com/",
+    "score": 219,
+    "comments": 49,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.876855+00:00"
+  },
+  {
+    "id": "50925154",
+    "source": "hackernews",
+    "title": "Own Your Phone",
+    "url": "https://www.ownyourphone.org/",
+    "score": 2004,
+    "comments": 552,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.884045+00:00"
+  },
+  {
+    "id": "50960211",
+    "source": "hackernews",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "score": 424,
+    "comments": 264,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.894146+00:00"
+  },
+  {
+    "id": "50952346",
+    "source": "hackernews",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "score": 229,
+    "comments": 48,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.927601+00:00"
+  },
+  {
+    "id": "50953587",
+    "source": "hackernews",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "score": 810,
+    "comments": 660,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.932733+00:00"
+  },
+  {
+    "id": "50951802",
+    "source": "hackernews",
+    "title": "The Future of Libjpeg-Turbo",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "score": 335,
+    "comments": 140,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.940758+00:00"
+  },
+  {
+    "id": "50957790",
+    "source": "hackernews",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "score": 688,
+    "comments": 664,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.947199+00:00"
+  },
+  {
+    "id": "50924121",
+    "source": "hackernews",
+    "title": "Internet Friends",
+    "url": "https://xkcd.com/3338/",
+    "score": 3338,
+    "comments": 694,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.976894+00:00"
+  },
+  {
+    "id": "50953345",
+    "source": "hackernews",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "score": 798,
+    "comments": 442,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:17.978957+00:00"
+  },
+  {
+    "id": "50956530",
+    "source": "hackernews",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "score": 412,
+    "comments": 116,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.018043+00:00"
+  },
+  {
+    "id": "50957204",
+    "source": "hackernews",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "score": 350,
+    "comments": 131,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.020091+00:00"
+  },
+  {
+    "id": "50966333",
+    "source": "hackernews",
+    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "score": 313,
+    "comments": 94,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.033978+00:00"
+  },
+  {
+    "id": "50936183",
+    "source": "hackernews",
+    "title": "Bill C-22's passage is a generational mistake",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "score": 1644,
+    "comments": 476,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.038269+00:00"
+  },
+  {
+    "id": "50940325",
+    "source": "hackernews",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "score": 1680,
+    "comments": 392,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.040871+00:00"
+  },
+  {
+    "id": "50957123",
+    "source": "hackernews",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "score": 451,
+    "comments": 274,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.052921+00:00"
+  },
+  {
+    "id": "50946561",
+    "source": "hackernews",
+    "title": "My first hardware project in Shenzhen",
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "score": 364,
+    "comments": 147,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.056352+00:00"
+  },
+  {
+    "id": "50924202",
+    "source": "hackernews",
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "score": 4009,
+    "comments": 1100,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.058946+00:00"
+  },
+  {
+    "id": "50956647",
+    "source": "hackernews",
+    "title": "Bongo Cat",
+    "url": "https://bongo.cat/",
+    "score": 405,
+    "comments": 75,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.062055+00:00"
+  },
+  {
+    "id": "50961743",
+    "source": "hackernews",
+    "title": "\u201cReject all\u201d didn\u2019t stop tracking on popular websites where the click worked",
+    "url": "https://opendingo.com/research/2026-11-popular-websites",
+    "score": 363,
+    "comments": 184,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.064418+00:00"
+  },
+  {
+    "id": "50951237",
+    "source": "hackernews",
+    "title": "Long Live Anna's Archive",
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "score": 1276,
+    "comments": 333,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.106628+00:00"
+  },
+  {
+    "id": "50954980",
+    "source": "hackernews",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "score": 355,
+    "comments": 27,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.112254+00:00"
+  },
+  {
+    "id": "50964854",
+    "source": "hackernews",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "score": 322,
+    "comments": 206,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.126610+00:00"
+  },
+  {
+    "id": "50947153",
+    "source": "hackernews",
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "score": 864,
+    "comments": 293,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.129251+00:00"
+  },
+  {
+    "id": "50955223",
+    "source": "hackernews",
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "score": 515,
+    "comments": 97,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.130828+00:00"
+  },
+  {
+    "id": "50947421",
+    "source": "hackernews",
+    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "score": 716,
+    "comments": 188,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.137980+00:00"
+  },
+  {
+    "id": "50944080",
+    "source": "hackernews",
+    "title": "Pangram Bounty Claimed",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "score": 320,
+    "comments": 263,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.151269+00:00"
+  },
+  {
+    "id": "50957839",
+    "source": "hackernews",
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "score": 346,
+    "comments": 155,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.156623+00:00"
+  },
+  {
+    "id": "50945279",
+    "source": "hackernews",
+    "title": "Mathocalypse Tracker",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "score": 208,
+    "comments": 163,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.194698+00:00"
+  },
+  {
+    "id": "50946331",
+    "source": "hackernews",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "score": 209,
+    "comments": 65,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.209311+00:00"
+  },
+  {
+    "id": "50951711",
+    "source": "hackernews",
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "url": "https://chalmovsky.com/posts/contabo",
+    "score": 327,
+    "comments": 82,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.214083+00:00"
+  },
+  {
+    "id": "50948647",
+    "source": "hackernews",
+    "title": "Lies, damned lies, and AI benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "score": 544,
+    "comments": 191,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.230032+00:00"
+  },
+  {
+    "id": "50936753",
+    "source": "hackernews",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "score": 1034,
+    "comments": 625,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.235801+00:00"
+  },
+  {
+    "id": "50930817",
+    "source": "hackernews",
+    "title": "Unshredding the Epstein Files",
+    "url": "https://thijs.net/posts/epstein-files-unshredded",
+    "score": 940,
+    "comments": 370,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.238843+00:00"
+  },
+  {
+    "id": "50914594",
+    "source": "hackernews",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "score": 309,
+    "comments": 149,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.297399+00:00"
+  },
+  {
+    "id": "50936130",
+    "source": "hackernews",
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "score": 257,
+    "comments": 115,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.305462+00:00"
+  },
+  {
+    "id": "50935913",
+    "source": "hackernews",
+    "title": "BX3D Engine for NES",
+    "url": "https://www.bxfoundry.com/bx3d/",
+    "score": 231,
+    "comments": 45,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.312162+00:00"
+  },
+  {
+    "id": "50928360",
+    "source": "hackernews",
+    "title": "Google Search now forcing login after 30 results",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "score": 576,
+    "comments": 308,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.313566+00:00"
+  },
+  {
+    "id": "50937027",
+    "source": "hackernews",
+    "title": "USB Lidar",
+    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "score": 241,
+    "comments": 57,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.321744+00:00"
+  },
+  {
+    "id": "50931799",
+    "source": "hackernews",
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "score": 508,
+    "comments": 203,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.329970+00:00"
+  },
+  {
+    "id": "50938897",
+    "source": "hackernews",
+    "title": "Go 1.28 Release Candidate is released",
+    "url": "https://go.dev/doc/go1.28",
+    "score": 225,
+    "comments": 100,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.361481+00:00"
+  },
+  {
+    "id": "50906571",
+    "source": "hackernews",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "score": 2525,
+    "comments": 1284,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.364376+00:00"
+  },
+  {
+    "id": "50942394",
+    "source": "hackernews",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "score": 474,
+    "comments": 151,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.379496+00:00"
+  },
+  {
+    "id": "50931374",
+    "source": "hackernews",
+    "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
+    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+    "score": 579,
+    "comments": 399,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.415648+00:00"
+  },
+  {
+    "id": "50939439",
+    "source": "hackernews",
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "score": 572,
+    "comments": 292,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.420971+00:00"
+  },
+  {
+    "id": "50926931",
+    "source": "hackernews",
+    "title": "Windscribe Is Leaving Canada",
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "score": 894,
+    "comments": 200,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.424866+00:00"
+  },
+  {
+    "id": "50942178",
+    "source": "hackernews",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "score": 550,
+    "comments": 82,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.436922+00:00"
+  },
+  {
+    "id": "50917360",
+    "source": "hackernews",
+    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "url": "https://cloud-lab-lovis.vercel.app",
+    "score": 492,
+    "comments": 96,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.462901+00:00"
+  },
+  {
+    "id": "50900902",
+    "source": "hackernews",
+    "title": "FreeBSD 15.2",
+    "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+    "score": 276,
+    "comments": 75,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.504616+00:00"
+  },
+  {
+    "id": "50927980",
+    "source": "hackernews",
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
+    "score": 2500,
+    "comments": 1088,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.504641+00:00"
+  },
+  {
+    "id": "50934614",
+    "source": "hackernews",
+    "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+    "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+    "score": 459,
+    "comments": 544,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.506850+00:00"
+  },
+  {
+    "id": "50947359",
+    "source": "hackernews",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "score": 293,
+    "comments": 124,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.517194+00:00"
+  },
+  {
+    "id": "50918356",
+    "source": "hackernews",
+    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "url": "https://blog.ui.com/article/introducing-unifi-remote",
+    "score": 307,
+    "comments": 134,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.532211+00:00"
+  },
+  {
+    "id": "50921498",
+    "source": "hackernews",
+    "title": "What's using all my System Data on iOS?",
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "score": 314,
+    "comments": 97,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.566161+00:00"
+  },
+  {
+    "id": "50938868",
+    "source": "hackernews",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "score": 673,
+    "comments": 406,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.582007+00:00"
+  },
+  {
+    "id": "50890124",
+    "source": "hackernews",
+    "title": "Pixel art for an incompetent artist",
+    "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+    "score": 274,
+    "comments": 141,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.596796+00:00"
+  },
+  {
+    "id": "50909348",
+    "source": "hackernews",
+    "title": "openpilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "score": 1132,
+    "comments": 454,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.596827+00:00"
+  },
+  {
+    "id": "50925648",
+    "source": "hackernews",
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "score": 227,
+    "comments": 92,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.598995+00:00"
+  },
+  {
+    "id": "50912948",
+    "source": "hackernews",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "score": 1029,
+    "comments": 335,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.611887+00:00"
+  },
+  {
+    "id": "50936177",
+    "source": "hackernews",
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "score": 771,
+    "comments": 322,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.623813+00:00"
+  },
+  {
+    "id": "50928210",
+    "source": "hackernews",
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "score": 666,
+    "comments": 293,
+    "subreddit": null,
+    "qualified_at": "2026-12-20T01:31:18.651927+00:00"
+  }
+]
