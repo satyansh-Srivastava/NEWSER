@@ -30,6 +30,56 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [788527c0ad01] `editor`: LLM call failed for 50968279: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [70ae780193e6] `editor`: LLM call failed for 50972693: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [7dbc1fe22a78] `editor`: LLM call failed for 50920154: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [1d6ee74d096f] `editor`: LLM call failed for 50918178: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [113ce89c4d43] `editor`: LLM call failed for 50978627: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [74e2cd5574ab] `editor`: LLM call failed for 50945868: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [930150e9a29b] `editor`: LLM call failed for 50951469: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [33a7166d9adc] `editor`: LLM call failed for 50961166: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [14de05583622] `editor`: LLM call failed for 50955613: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [754851ef2370] `editor`: LLM call failed for 50965110: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [6877f587c6ec] `editor`: LLM call failed for 50975635: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [e9f37c0b52f0] `editor`: LLM call failed for 50975293: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [5e3c7d4af2f7] `editor`: LLM call failed for 50939404: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [e48522719ac1] `editor`: LLM call failed for 50976255: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [5b4a4f548d5a] `editor`: LLM call failed for 50978800: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [522731de156c] `editor`: LLM call failed for 50945257: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [45215cf798b9] `editor`: LLM call failed for 50979897: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [d137ed0208a2] `editor`: LLM call failed for 50972208: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [b26cacd1f911] `editor`: LLM call failed for 50974454: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [8e072ab16780] `editor`: LLM call failed for 50980867: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [0465df6dd925] `editor`: LLM call failed for 50977627: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [c6c3ff03cdae] `editor`: LLM call failed for 50952276: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
+
+- [87ab72720a35] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=50954030 (first seen 2026-12-21)
+
+- [9700d8e9f0a6] `extractor`: bot-blocked (403): https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 (first seen 2026-12-21)
+
+- [2206b104929d] `extractor`: bot-block page detected: https://news.ycombinator.com/item?id=50975131 (first seen 2026-12-21)
+
 - [0105f16e4b35] `editor`: LLM call failed for 50946331: ANTHROPIC_API_KEY is not set (first seen 2026-12-20)
 
 - [23befdb7ac04] `editor`: LLM call failed for 50957839: ANTHROPIC_API_KEY is not set (first seen 2026-12-20)
