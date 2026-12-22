@@ -30,6 +30,80 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [28d6d8f29784] `editor`: LLM call failed for 50983734: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [205cee8b29c4] `editor`: LLM call failed for 50979750: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [f5d4b6ced758] `editor`: LLM call failed for 50982994: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [67fd1c21432a] `editor`: LLM call failed for 50950956: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [ce99e1246b65] `editor`: LLM call failed for 50993690: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [7257abb82110] `editor`: LLM call failed for 50983207: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [929b5fa8ced6] `editor`: LLM call failed for 50982847: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [ed9a4c219e84] `editor`: LLM call failed for 50983461: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [1f73224f9758] `editor`: LLM call failed for 50991352: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [d21d2ab08f78] `editor`: LLM call failed for 50988103: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [2920407346f1] `editor`: LLM call failed for 50984249: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [ee99b69114b9] `editor`: LLM call failed for 50984235: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [a23f0849ce4b] `editor`: LLM call failed for 50991498: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [f0a46c8fc2e3] `editor`: LLM call failed for 50989599: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [88c38cee5e75] `editor`: LLM call failed for 50987260: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [c492b87dbe8f] `editor`: LLM call failed for 50994244: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [adca6d1cb0fd] `editor`: LLM call failed for 50952351: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [4ac1db133180] `editor`: LLM call failed for 50989626: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [96e4962a8663] `editor`: LLM call failed for 50997451: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [6fc92224fa50] `editor`: LLM call failed for 50991112: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [d2dba40a58d1] `editor`: LLM call failed for 50990663: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [547a1d342c56] `editor`: LLM call failed for 50989948: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [6da5d6f531a1] `editor`: LLM call failed for 50991037: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [1ff50f4b0470] `editor`: LLM call failed for 50988234: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [ef5493c3737a] `editor`: LLM call failed for 50992330: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [060e6f1f8cd3] `editor`: LLM call failed for 50995718: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [4235fb5fcf3a] `editor`: LLM call failed for 50994007: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [3ef3210757cb] `editor`: LLM call failed for 50990681: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [6f466e0b4872] `editor`: LLM call failed for 50996047: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [fbb39aff9439] `editor`: LLM call failed for 50993391: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [7d17b775ccd4] `editor`: LLM call failed for 50997088: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [ba17cf279183] `editor`: LLM call failed for 50999227: ANTHROPIC_API_KEY is not set (first seen 2026-12-22)
+
+- [de373b1a9294] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=50950472 (first seen 2026-12-22)
+
+- [f182a5bcac93] `extractor`: bot-block page detected: https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer (first seen 2026-12-22)
+
+- [9df0505d81a9] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=50968353 (first seen 2026-12-22)
+
+- [3dc988ae089e] `extractor`: HTTP 429 for https://windigoproductions.itch.io/rome-rise-and-fall (first seen 2026-12-22)
+
+- [8b282a26ab39] `extractor`: bot-blocked (403): https://www.cgd.pt/ (first seen 2026-12-22)
+
 - [788527c0ad01] `editor`: LLM call failed for 50968279: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
 
 - [70ae780193e6] `editor`: LLM call failed for 50972693: ANTHROPIC_API_KEY is not set (first seen 2026-12-21)
