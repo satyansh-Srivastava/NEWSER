@@ -30,6 +30,62 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [7599ef7cfae6] `editor`: LLM call failed for 51022703: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [93fd8f5ef757] `editor`: LLM call failed for 51025030: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [f60759d6702f] `editor`: LLM call failed for 51023701: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [8e1fcde1b927] `editor`: LLM call failed for 51019938: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [7c7f22d88168] `editor`: LLM call failed for 51009503: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [0bc3fc49f9f6] `editor`: LLM call failed for 51014479: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [7bf87bda3de9] `editor`: LLM call failed for 51000559: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [5d480ea027eb] `editor`: LLM call failed for 51016411: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [163f0e37a5df] `editor`: LLM call failed for 50975459: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [a7d960bdfd48] `editor`: LLM call failed for 51012335: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [bc956c84821d] `editor`: LLM call failed for 51017768: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [c01eec30f80d] `editor`: LLM call failed for 51018472: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [2d4b7ee3d1ec] `editor`: LLM call failed for 51019266: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [00d1d7cf79b6] `editor`: LLM call failed for 51021542: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [a6931c643b87] `editor`: LLM call failed for 51022690: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [dca7c49a9aa7] `editor`: LLM call failed for 51023153: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [6dd255aa88b7] `editor`: LLM call failed for 51019777: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [897bb0f3164e] `editor`: LLM call failed for 51019482: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [1078a99165b1] `editor`: LLM call failed for 51022963: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [8db28be7a97e] `editor`: LLM call failed for 51019176: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [473be9f0a7dd] `editor`: LLM call failed for 51025260: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [539370deaada] `editor`: LLM call failed for 51026332: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [2754fdae5a44] `editor`: LLM call failed for 51025885: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [4c2843872ce7] `editor`: LLM call failed for 50999769: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [0c1be2e6283b] `editor`: LLM call failed for 51030873: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
+
+- [aea3582a6c5c] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=51020354 (first seen 2026-12-24)
+
+- [ccf30dfd43d1] `extractor`: bot-blocked (403): https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html (first seen 2026-12-24)
+
+- [b6207692f695] `extractor`: bot-block page detected: https://news.ycombinator.com/item?id=51027707 (first seen 2026-12-24)
+
 - [f24c3c4d3905] `editor`: LLM call failed for 51004152: ANTHROPIC_API_KEY is not set (first seen 2026-12-23)
 
 - [5726d20616ce] `editor`: LLM call failed for 50987780: ANTHROPIC_API_KEY is not set (first seen 2026-12-23)
