@@ -30,6 +30,58 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [db1a2f734f84] `editor`: LLM call failed for 51030446: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [2d674b8d6aa8] `editor`: LLM call failed for 51028154: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [34f44eaec651] `editor`: LLM call failed for 51028780: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [8edcd2110575] `editor`: LLM call failed for 51032133: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [a5e3bafef23b] `editor`: LLM call failed for 51028704: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [c7fa047625e0] `editor`: LLM call failed for 51028083: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [1b8e1017edf2] `editor`: LLM call failed for 51030851: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [1694540dc98e] `editor`: LLM call failed for 51031812: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [52b011a8639a] `editor`: LLM call failed for 51034783: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [7003c44d05c5] `editor`: LLM call failed for 51042083: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [50b5d0f49767] `editor`: LLM call failed for 51033885: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [2f65b00ddad8] `editor`: LLM call failed for 51011477: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [e90e800ad89c] `editor`: LLM call failed for 51035998: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [e24f3a4af8de] `editor`: LLM call failed for 51036170: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [ec0f985aefe2] `editor`: LLM call failed for 51035653: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [997c9236f606] `editor`: LLM call failed for 51040075: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [40d6e3628977] `editor`: LLM call failed for 51039008: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [289bad3588df] `editor`: LLM call failed for 51039205: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [0e9985ac1d63] `editor`: LLM call failed for 50991550: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [bc1dd0c06d24] `editor`: LLM call failed for 51027595: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [1cb565b897ef] `editor`: LLM call failed for 51041924: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
+
+- [61e1b329bc20] `extractor`: bot-blocked (403): https://www.reddit.com/r/codex/s/Tgrc4tzo4a (first seen 2026-12-25)
+
+- [6bbd8758ab69] `extractor`: bot-blocked (403): https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e (first seen 2026-12-25)
+
+- [72c56edee2b9] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=51008888 (first seen 2026-12-25)
+
+- [4982424c4aae] `extractor`: bot-blocked (403): https://www.fastcompany.com/91648185/palmpilot-apps (first seen 2026-12-25)
+
+- [5380fd863e09] `extractor`: HTTP 401 for https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ (first seen 2026-12-25)
+
 - [7599ef7cfae6] `editor`: LLM call failed for 51022703: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)
 
 - [93fd8f5ef757] `editor`: LLM call failed for 51025030: ANTHROPIC_API_KEY is not set (first seen 2026-12-24)

@@ -1,0 +1,782 @@
+[
+  {
+    "id": "51041924",
+    "source": "hackernews",
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "score": 348,
+    "comments": 84,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.208263+00:00"
+  },
+  {
+    "id": "51027595",
+    "source": "hackernews",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "score": 1092,
+    "comments": 382,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.210034+00:00"
+  },
+  {
+    "id": "50991550",
+    "source": "hackernews",
+    "title": "Getting Started with Open Models",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "score": 753,
+    "comments": 101,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.217241+00:00"
+  },
+  {
+    "id": "51036098",
+    "source": "hackernews",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "score": 696,
+    "comments": 1028,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.217261+00:00"
+  },
+  {
+    "id": "51039205",
+    "source": "hackernews",
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "score": 911,
+    "comments": 300,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.217275+00:00"
+  },
+  {
+    "id": "51039008",
+    "source": "hackernews",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "score": 425,
+    "comments": 206,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.231551+00:00"
+  },
+  {
+    "id": "51025885",
+    "source": "hackernews",
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "score": 1348,
+    "comments": 165,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.231586+00:00"
+  },
+  {
+    "id": "51040075",
+    "source": "hackernews",
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "score": 202,
+    "comments": 91,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.236202+00:00"
+  },
+  {
+    "id": "51035653",
+    "source": "hackernews",
+    "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "score": 227,
+    "comments": 102,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.319580+00:00"
+  },
+  {
+    "id": "51036170",
+    "source": "hackernews",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "score": 1102,
+    "comments": 671,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.333624+00:00"
+  },
+  {
+    "id": "51035998",
+    "source": "hackernews",
+    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "url": "https://mackgrenfell.com/berlin-wall",
+    "score": 216,
+    "comments": 85,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.349160+00:00"
+  },
+  {
+    "id": "51011477",
+    "source": "hackernews",
+    "title": "New Inkling Interaction Model",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "score": 219,
+    "comments": 43,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.362355+00:00"
+  },
+  {
+    "id": "51033885",
+    "source": "hackernews",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "score": 717,
+    "comments": 328,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.411243+00:00"
+  },
+  {
+    "id": "51042083",
+    "source": "hackernews",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "score": 460,
+    "comments": 194,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.413282+00:00"
+  },
+  {
+    "id": "50999769",
+    "source": "hackernews",
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "score": 890,
+    "comments": 1310,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.471122+00:00"
+  },
+  {
+    "id": "51034783",
+    "source": "hackernews",
+    "title": "Samsung moves SmartThings API access behind paywall",
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "score": 273,
+    "comments": 99,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.531779+00:00"
+  },
+  {
+    "id": "51031812",
+    "source": "hackernews",
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "url": "https://news.ycombinator.com/item?id=51031812",
+    "score": 225,
+    "comments": 141,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.565231+00:00"
+  },
+  {
+    "id": "51010247",
+    "source": "hackernews",
+    "title": "The PalmPilot was a software wonderland\u2013no app store required",
+    "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "score": 290,
+    "comments": 208,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.571699+00:00"
+  },
+  {
+    "id": "51030851",
+    "source": "hackernews",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "score": 533,
+    "comments": 194,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.571718+00:00"
+  },
+  {
+    "id": "51028083",
+    "source": "hackernews",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "score": 212,
+    "comments": 103,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.580893+00:00"
+  },
+  {
+    "id": "51028704",
+    "source": "hackernews",
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "url": "https://news.ycombinator.com/item?id=51028704",
+    "score": 388,
+    "comments": 384,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.584350+00:00"
+  },
+  {
+    "id": "51032133",
+    "source": "hackernews",
+    "title": "A sonnet for another machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "score": 445,
+    "comments": 465,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.632432+00:00"
+  },
+  {
+    "id": "51008888",
+    "source": "hackernews",
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "url": "https://news.ycombinator.com/item?id=51008888",
+    "score": 1043,
+    "comments": 127,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.667823+00:00"
+  },
+  {
+    "id": "51008586",
+    "source": "hackernews",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "score": 1583,
+    "comments": 334,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.667841+00:00"
+  },
+  {
+    "id": "51026332",
+    "source": "hackernews",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "score": 487,
+    "comments": 241,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.669365+00:00"
+  },
+  {
+    "id": "51012156",
+    "source": "hackernews",
+    "title": "Starship Caught",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "score": 1696,
+    "comments": 1058,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.673333+00:00"
+  },
+  {
+    "id": "50999227",
+    "source": "hackernews",
+    "title": "\u201cI can't give you that tokenizer\u201d",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "score": 2906,
+    "comments": 812,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.686621+00:00"
+  },
+  {
+    "id": "51002442",
+    "source": "hackernews",
+    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "score": 1761,
+    "comments": 523,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.688962+00:00"
+  },
+  {
+    "id": "51022963",
+    "source": "hackernews",
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "score": 334,
+    "comments": 108,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.735367+00:00"
+  },
+  {
+    "id": "51030873",
+    "source": "hackernews",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "score": 642,
+    "comments": 284,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.735388+00:00"
+  },
+  {
+    "id": "51019777",
+    "source": "hackernews",
+    "title": "Microsoft's 1.4B Buildings",
+    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "score": 220,
+    "comments": 41,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.763405+00:00"
+  },
+  {
+    "id": "51025260",
+    "source": "hackernews",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "score": 416,
+    "comments": 152,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.771964+00:00"
+  },
+  {
+    "id": "51002896",
+    "source": "hackernews",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "score": 1391,
+    "comments": 557,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.805808+00:00"
+  },
+  {
+    "id": "51023153",
+    "source": "hackernews",
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "url": "https://yle.fi/a/74-20263893",
+    "score": 347,
+    "comments": 407,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.867244+00:00"
+  },
+  {
+    "id": "51019266",
+    "source": "hackernews",
+    "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "score": 228,
+    "comments": 201,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.876392+00:00"
+  },
+  {
+    "id": "51022690",
+    "source": "hackernews",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "score": 603,
+    "comments": 171,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.880352+00:00"
+  },
+  {
+    "id": "51029028",
+    "source": "hackernews",
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "score": 265,
+    "comments": 161,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.889621+00:00"
+  },
+  {
+    "id": "51028780",
+    "source": "hackernews",
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "score": 327,
+    "comments": 29,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.898145+00:00"
+  },
+  {
+    "id": "51028154",
+    "source": "hackernews",
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "score": 229,
+    "comments": 54,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.943806+00:00"
+  },
+  {
+    "id": "51021542",
+    "source": "hackernews",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "score": 226,
+    "comments": 131,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.965902+00:00"
+  },
+  {
+    "id": "50975459",
+    "source": "hackernews",
+    "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "score": 228,
+    "comments": 131,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.980710+00:00"
+  },
+  {
+    "id": "51019176",
+    "source": "hackernews",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "score": 531,
+    "comments": 191,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:38.994588+00:00"
+  },
+  {
+    "id": "51000839",
+    "source": "hackernews",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "score": 1234,
+    "comments": 659,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.007022+00:00"
+  },
+  {
+    "id": "51017091",
+    "source": "hackernews",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "score": 924,
+    "comments": 219,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.048505+00:00"
+  },
+  {
+    "id": "51002321",
+    "source": "hackernews",
+    "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+    "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+    "score": 293,
+    "comments": 73,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.081011+00:00"
+  },
+  {
+    "id": "51012335",
+    "source": "hackernews",
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "score": 226,
+    "comments": 88,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.083572+00:00"
+  },
+  {
+    "id": "51000559",
+    "source": "hackernews",
+    "title": "Bike Around NYC",
+    "url": "https://bikenyc.netlify.app/",
+    "score": 211,
+    "comments": 55,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.093369+00:00"
+  },
+  {
+    "id": "51006486",
+    "source": "hackernews",
+    "title": "Linux on Apple Silicon M1-M6",
+    "url": "https://aurorasilicon.org/",
+    "score": 875,
+    "comments": 731,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.098667+00:00"
+  },
+  {
+    "id": "51012173",
+    "source": "hackernews",
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "score": 489,
+    "comments": 255,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.101593+00:00"
+  },
+  {
+    "id": "51008021",
+    "source": "hackernews",
+    "title": "Ask HN: Best book you read in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51008021",
+    "score": 484,
+    "comments": 681,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.120697+00:00"
+  },
+  {
+    "id": "51012951",
+    "source": "hackernews",
+    "title": "Verified ZDR",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "score": 528,
+    "comments": 229,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.122784+00:00"
+  },
+  {
+    "id": "51019482",
+    "source": "hackernews",
+    "title": "Baldur's Gate II",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "score": 374,
+    "comments": 183,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.142900+00:00"
+  },
+  {
+    "id": "51009503",
+    "source": "hackernews",
+    "title": "You probably want to train your own decision model",
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "score": 210,
+    "comments": 49,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.164825+00:00"
+  },
+  {
+    "id": "50995718",
+    "source": "hackernews",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "score": 1292,
+    "comments": 1395,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.183726+00:00"
+  },
+  {
+    "id": "51018472",
+    "source": "hackernews",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "score": 362,
+    "comments": 50,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.191681+00:00"
+  },
+  {
+    "id": "50998293",
+    "source": "hackernews",
+    "title": "New York governor vetoes threat to the open web",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "score": 490,
+    "comments": 143,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.191698+00:00"
+  },
+  {
+    "id": "51017768",
+    "source": "hackernews",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "score": 305,
+    "comments": 185,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.196204+00:00"
+  },
+  {
+    "id": "51016411",
+    "source": "hackernews",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "score": 837,
+    "comments": 114,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.198659+00:00"
+  },
+  {
+    "id": "50988579",
+    "source": "hackernews",
+    "title": "Simulated Violin",
+    "url": "https://www.virtu.is/p/simulated-violin",
+    "score": 247,
+    "comments": 53,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.201302+00:00"
+  },
+  {
+    "id": "51014479",
+    "source": "hackernews",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "score": 417,
+    "comments": 128,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.219890+00:00"
+  },
+  {
+    "id": "51000756",
+    "source": "hackernews",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "score": 935,
+    "comments": 185,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.238868+00:00"
+  },
+  {
+    "id": "51010557",
+    "source": "hackernews",
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "score": 354,
+    "comments": 186,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.290316+00:00"
+  },
+  {
+    "id": "50994523",
+    "source": "hackernews",
+    "title": "Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "score": 274,
+    "comments": 114,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.305845+00:00"
+  },
+  {
+    "id": "51005157",
+    "source": "hackernews",
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "score": 499,
+    "comments": 266,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.312452+00:00"
+  },
+  {
+    "id": "50952351",
+    "source": "hackernews",
+    "title": "Formal Methods Theater",
+    "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+    "score": 396,
+    "comments": 167,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.322241+00:00"
+  },
+  {
+    "id": "50996047",
+    "source": "hackernews",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "score": 943,
+    "comments": 269,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.322256+00:00"
+  },
+  {
+    "id": "50999634",
+    "source": "hackernews",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "score": 720,
+    "comments": 119,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.342773+00:00"
+  },
+  {
+    "id": "51036911",
+    "source": "hackernews",
+    "title": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "score": 345,
+    "comments": 212,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.393559+00:00"
+  },
+  {
+    "id": "51030446",
+    "source": "hackernews",
+    "title": "I Stand with ASML",
+    "url": "https://lithowar.com/stand-with-asml/",
+    "score": 248,
+    "comments": 259,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.396691+00:00"
+  },
+  {
+    "id": "51006911",
+    "source": "hackernews",
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "score": 551,
+    "comments": 209,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.405785+00:00"
+  },
+  {
+    "id": "51002970",
+    "source": "hackernews",
+    "title": "Zotero 11",
+    "url": "https://www.zotero.org/blog/zotero-11/",
+    "score": 214,
+    "comments": 23,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.413462+00:00"
+  },
+  {
+    "id": "50997451",
+    "source": "hackernews",
+    "title": "Starship Flight 16",
+    "url": "https://www.spacex.com/launches/starship-flight-16",
+    "score": 277,
+    "comments": 156,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.418971+00:00"
+  },
+  {
+    "id": "50989626",
+    "source": "hackernews",
+    "title": "I am not afraid for the future of mathematics",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "score": 274,
+    "comments": 200,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.430333+00:00"
+  },
+  {
+    "id": "51013015",
+    "source": "hackernews",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
+    "score": 621,
+    "comments": 318,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.456896+00:00"
+  },
+  {
+    "id": "50984235",
+    "source": "hackernews",
+    "title": "EY study finds AI value is lost where work hasn\u2019t been redesigned",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "score": 343,
+    "comments": 226,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.476995+00:00"
+  },
+  {
+    "id": "51011848",
+    "source": "hackernews",
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "score": 505,
+    "comments": 261,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.479779+00:00"
+  },
+  {
+    "id": "50925154",
+    "source": "hackernews",
+    "title": "Own Your Phone",
+    "url": "https://www.ownyourphone.org/",
+    "score": 2051,
+    "comments": 569,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.485135+00:00"
+  },
+  {
+    "id": "50999318",
+    "source": "hackernews",
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container",
+    "score": 266,
+    "comments": 70,
+    "subreddit": null,
+    "qualified_at": "2026-12-25T02:50:39.492049+00:00"
+  }
+]
