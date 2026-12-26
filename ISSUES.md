@@ -30,6 +30,46 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [b9785f58b199] `editor`: LLM call failed for 51020661: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [156deb7a7a31] `editor`: LLM call failed for 51035762: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [90033cd351f8] `editor`: LLM call failed for 51028540: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [7fafd5235dd4] `editor`: LLM call failed for 51032936: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [06bb23382c6f] `editor`: LLM call failed for 51030842: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [651befb3d92e] `editor`: LLM call failed for 51043148: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [979866f2a5c9] `editor`: LLM call failed for 51045612: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [770e500d797c] `editor`: LLM call failed for 51046440: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [a37737dc2842] `editor`: LLM call failed for 51048937: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [c7e99d31264c] `editor`: LLM call failed for 51048325: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [a5ccd2f351b2] `editor`: LLM call failed for 51049880: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [e70831dcb2bd] `editor`: LLM call failed for 51045657: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [835a0d02888d] `editor`: LLM call failed for 51050528: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [e56b60ea39a6] `editor`: LLM call failed for 51053188: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [a9af8683745c] `editor`: LLM call failed for 51050196: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [cba353c4c0aa] `editor`: LLM call failed for 51052051: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [d3f4a5dcaf2b] `editor`: LLM call failed for 51050669: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [04414282c24e] `editor`: LLM call failed for 51049398: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
+
+- [52573f1d2ad5] `extractor`: bot-blocked (403): https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ (first seen 2026-12-26)
+
+- [97e3bd0b4ecc] `extractor`: bot-blocked (403): https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html (first seen 2026-12-26)
+
 - [db1a2f734f84] `editor`: LLM call failed for 51030446: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
 
 - [2d674b8d6aa8] `editor`: LLM call failed for 51028154: ANTHROPIC_API_KEY is not set (first seen 2026-12-25)
