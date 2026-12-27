@@ -30,6 +30,52 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [4d5a6f42a72f] `editor`: LLM call failed for 51023662: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [14a80e3ea816] `editor`: LLM call failed for 51060623: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [93526279547a] `editor`: LLM call failed for 51054983: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [35bb5a1bab41] `editor`: LLM call failed for 51062008: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [00b6f7d7851d] `editor`: LLM call failed for 51053511: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [e3995b2505ba] `editor`: LLM call failed for 51045551: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [3286c445573c] `editor`: LLM call failed for 51047663: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [8b4c388a913e] `editor`: LLM call failed for 51049698: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [4aaa7e124783] `editor`: LLM call failed for 51052301: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [4ed291e16afd] `editor`: LLM call failed for 51046184: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [637a90bd5380] `editor`: LLM call failed for 51062125: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [e85d8c333aeb] `editor`: LLM call failed for 51054158: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [e59264ef409a] `editor`: LLM call failed for 51053147: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [e4557c4a214a] `editor`: LLM call failed for 51063238: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [c0dc3a774487] `editor`: LLM call failed for 51059526: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [8c91295ccf77] `editor`: LLM call failed for 51060641: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [6cd65563dec8] `editor`: LLM call failed for 51053815: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [a1390b932a1e] `editor`: LLM call failed for 51062875: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [3a0e7bcad06e] `editor`: LLM call failed for 51061881: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
+
+- [79fbab0a0a04] `extractor`: failed to fetch https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15) (first seen 2026-12-27)
+
+- [f5418b83a796] `extractor`: bot-blocked (403): https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ (first seen 2026-12-27)
+
+- [b81d08b218ad] `extractor`: bot-blocked (403): https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology (first seen 2026-12-27)
+
+- [8dd9f9c1d8a9] `extractor`: bot-blocked (403): https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial (first seen 2026-12-27)
+
 - [b9785f58b199] `editor`: LLM call failed for 51020661: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
 
 - [156deb7a7a31] `editor`: LLM call failed for 51035762: ANTHROPIC_API_KEY is not set (first seen 2026-12-26)
