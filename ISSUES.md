@@ -30,6 +30,52 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [3fbd5b9de993] `editor`: LLM call failed for 51057952: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [0a8981827fa3] `editor`: LLM call failed for 51063812: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [768d86e2effb] `editor`: LLM call failed for 51061657: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [3b23f26829f2] `editor`: LLM call failed for 51066178: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [0336a68e8b5e] `editor`: LLM call failed for 51063954: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [b664bb02f8f4] `editor`: LLM call failed for 51067212: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [41617e903974] `editor`: LLM call failed for 51066416: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [29b8937414cc] `editor`: LLM call failed for 51072023: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [48e4124c710b] `editor`: LLM call failed for 51073273: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [d02cac4a6077] `editor`: LLM call failed for 51072509: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [12bb7266a459] `editor`: LLM call failed for 51071146: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [51f269bd22a4] `editor`: LLM call failed for 51074546: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [a821886c7cad] `editor`: LLM call failed for 51072633: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [83bd2281a991] `editor`: LLM call failed for 51072336: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [30c6a3e1096c] `editor`: LLM call failed for 51073734: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [023d8699b80c] `editor`: LLM call failed for 51073598: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [41b7ba8746ce] `editor`: LLM call failed for 51074580: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [fac9a0cd3f48] `editor`: LLM call failed for 51075712: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [999f428ed36d] `editor`: LLM call failed for 51076855: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
+
+- [60d2559c9674] `extractor`: bot-blocked (403): https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F (first seen 2026-12-28)
+
+- [d54c00ae3df9] `extractor`: failed to fetch https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and: HTTPSConnectionPool(host='bsos.umd.edu', port=443): Max retries exceeded with url: /featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and (Caused by ConnectTimeoutError(<HTTPSConnection(host='bsos.umd.edu', port=443) at 0x7f38f6cfe550>, 'Connection to bsos.umd.edu timed out. (connect timeout=15)')) (first seen 2026-12-28)
+
+- [d4b56c624dae] `extractor`: failed to fetch https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/: HTTPSConnectionPool(host='www.media.mit.edu', port=443): Max retries exceeded with url: /projects/non-overlapping-floral-patterns/overview/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.media.mit.edu', port=443) at 0x7f38f6cfed50>, 'Connection to www.media.mit.edu timed out. (connect timeout=15)')) (first seen 2026-12-28)
+
+- [70eabf46a125] `extractor`: bot-block page detected: https://sylvestre.dev/blog/human-mouse-movement (first seen 2026-12-28)
+
 - [4d5a6f42a72f] `editor`: LLM call failed for 51023662: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)
 
 - [14a80e3ea816] `editor`: LLM call failed for 51060623: ANTHROPIC_API_KEY is not set (first seen 2026-12-27)

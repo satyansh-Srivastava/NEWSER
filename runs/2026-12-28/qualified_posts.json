@@ -1,0 +1,622 @@
+[
+  {
+    "id": "51076855",
+    "source": "hackernews",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "score": 293,
+    "comments": 105,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.177594+00:00"
+  },
+  {
+    "id": "51075712",
+    "source": "hackernews",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "score": 470,
+    "comments": 89,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.180130+00:00"
+  },
+  {
+    "id": "51074580",
+    "source": "hackernews",
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "score": 224,
+    "comments": 106,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.186108+00:00"
+  },
+  {
+    "id": "51073598",
+    "source": "hackernews",
+    "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "score": 356,
+    "comments": 286,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.189221+00:00"
+  },
+  {
+    "id": "51073734",
+    "source": "hackernews",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "url": "https://tinyapps.org/",
+    "score": 338,
+    "comments": 67,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.189238+00:00"
+  },
+  {
+    "id": "51072336",
+    "source": "hackernews",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "score": 465,
+    "comments": 187,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.194722+00:00"
+  },
+  {
+    "id": "51072633",
+    "source": "hackernews",
+    "title": "New Collision Attacks on SHA-512",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "score": 556,
+    "comments": 172,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.194737+00:00"
+  },
+  {
+    "id": "51074546",
+    "source": "hackernews",
+    "title": "Pulling up the ladder, locking down the future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "score": 1085,
+    "comments": 494,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.197310+00:00"
+  },
+  {
+    "id": "51035710",
+    "source": "hackernews",
+    "title": "I spent 4 days trying to fake a human mouse",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "score": 352,
+    "comments": 102,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.315531+00:00"
+  },
+  {
+    "id": "51071146",
+    "source": "hackernews",
+    "title": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "score": 260,
+    "comments": 54,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.319259+00:00"
+  },
+  {
+    "id": "51072509",
+    "source": "hackernews",
+    "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "score": 310,
+    "comments": 164,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.320998+00:00"
+  },
+  {
+    "id": "51065904",
+    "source": "hackernews",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "score": 599,
+    "comments": 47,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.322595+00:00"
+  },
+  {
+    "id": "51070087",
+    "source": "hackernews",
+    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "score": 227,
+    "comments": 454,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.329585+00:00"
+  },
+  {
+    "id": "51073273",
+    "source": "hackernews",
+    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+    "url": "https://news.ycombinator.com/item?id=51073273",
+    "score": 373,
+    "comments": 383,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.354838+00:00"
+  },
+  {
+    "id": "51072023",
+    "source": "hackernews",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "score": 523,
+    "comments": 258,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.446974+00:00"
+  },
+  {
+    "id": "51066416",
+    "source": "hackernews",
+    "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "score": 244,
+    "comments": 96,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.456169+00:00"
+  },
+  {
+    "id": "51062875",
+    "source": "hackernews",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "score": 1171,
+    "comments": 465,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.457799+00:00"
+  },
+  {
+    "id": "51067212",
+    "source": "hackernews",
+    "title": "State of Obsidian 2026",
+    "url": "https://obsidian.md/2026/",
+    "score": 260,
+    "comments": 172,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.484316+00:00"
+  },
+  {
+    "id": "51063954",
+    "source": "hackernews",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "score": 216,
+    "comments": 101,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.592436+00:00"
+  },
+  {
+    "id": "51066178",
+    "source": "hackernews",
+    "title": "C/C++: Faster Than Light Compiler",
+    "url": "https://rysana.com/ftlc",
+    "score": 216,
+    "comments": 175,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.600487+00:00"
+  },
+  {
+    "id": "51061881",
+    "source": "hackernews",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "score": 1831,
+    "comments": 1317,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.614068+00:00"
+  },
+  {
+    "id": "51046440",
+    "source": "hackernews",
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "score": 1555,
+    "comments": 492,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.739451+00:00"
+  },
+  {
+    "id": "51055663",
+    "source": "hackernews",
+    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "score": 368,
+    "comments": 87,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.741999+00:00"
+  },
+  {
+    "id": "51025885",
+    "source": "hackernews",
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "score": 1488,
+    "comments": 168,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.756055+00:00"
+  },
+  {
+    "id": "51052051",
+    "source": "hackernews",
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "score": 1409,
+    "comments": 583,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.756075+00:00"
+  },
+  {
+    "id": "51061657",
+    "source": "hackernews",
+    "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "score": 462,
+    "comments": 489,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.872946+00:00"
+  },
+  {
+    "id": "51027595",
+    "source": "hackernews",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "score": 2005,
+    "comments": 736,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.883325+00:00"
+  },
+  {
+    "id": "51054158",
+    "source": "hackernews",
+    "title": "End of an Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "score": 1031,
+    "comments": 842,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.886738+00:00"
+  },
+  {
+    "id": "51063812",
+    "source": "hackernews",
+    "title": "Ask HN: How are you hoping to build a business in the AI era?",
+    "url": "https://news.ycombinator.com/item?id=51063812",
+    "score": 217,
+    "comments": 355,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.888672+00:00"
+  },
+  {
+    "id": "51057952",
+    "source": "hackernews",
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "score": 263,
+    "comments": 95,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.898893+00:00"
+  },
+  {
+    "id": "51053147",
+    "source": "hackernews",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "score": 638,
+    "comments": 935,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:57.900455+00:00"
+  },
+  {
+    "id": "51053815",
+    "source": "hackernews",
+    "title": "Roughly Here: Finds where you are from network delay alone",
+    "url": "https://roughlyhere.com/",
+    "score": 359,
+    "comments": 156,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.023981+00:00"
+  },
+  {
+    "id": "51058031",
+    "source": "hackernews",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "score": 216,
+    "comments": 229,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.033480+00:00"
+  },
+  {
+    "id": "51062162",
+    "source": "hackernews",
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "score": 623,
+    "comments": 329,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.042384+00:00"
+  },
+  {
+    "id": "51052301",
+    "source": "hackernews",
+    "title": "Challenging projects every programmer should try (2019)",
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "score": 270,
+    "comments": 129,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.160403+00:00"
+  },
+  {
+    "id": "51060641",
+    "source": "hackernews",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "score": 364,
+    "comments": 203,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.164544+00:00"
+  },
+  {
+    "id": "51063238",
+    "source": "hackernews",
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "url": "https://news.ycombinator.com/item?id=51063238",
+    "score": 349,
+    "comments": 324,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.167359+00:00"
+  },
+  {
+    "id": "51045657",
+    "source": "hackernews",
+    "title": "Anacron was backdoored, what now",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "score": 303,
+    "comments": 192,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.184629+00:00"
+  },
+  {
+    "id": "51062125",
+    "source": "hackernews",
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "score": 247,
+    "comments": 159,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.316329+00:00"
+  },
+  {
+    "id": "51049698",
+    "source": "hackernews",
+    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "score": 218,
+    "comments": 77,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.323752+00:00"
+  },
+  {
+    "id": "51059526",
+    "source": "hackernews",
+    "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "score": 253,
+    "comments": 67,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.323765+00:00"
+  },
+  {
+    "id": "51050196",
+    "source": "hackernews",
+    "title": "Found a backdoor on my NixOS laptop",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "score": 632,
+    "comments": 514,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.449142+00:00"
+  },
+  {
+    "id": "51050669",
+    "source": "hackernews",
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "score": 429,
+    "comments": 145,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.451504+00:00"
+  },
+  {
+    "id": "51041924",
+    "source": "hackernews",
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "score": 733,
+    "comments": 295,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.454521+00:00"
+  },
+  {
+    "id": "51036098",
+    "source": "hackernews",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "score": 1009,
+    "comments": 1151,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.458632+00:00"
+  },
+  {
+    "id": "51060623",
+    "source": "hackernews",
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "score": 334,
+    "comments": 366,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.473494+00:00"
+  },
+  {
+    "id": "51053188",
+    "source": "hackernews",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "score": 478,
+    "comments": 300,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.481918+00:00"
+  },
+  {
+    "id": "51045551",
+    "source": "hackernews",
+    "title": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "score": 211,
+    "comments": 85,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.501674+00:00"
+  },
+  {
+    "id": "51049398",
+    "source": "hackernews",
+    "title": "The Grug Brained Developer (2022)",
+    "url": "https://grugbrain.dev/",
+    "score": 741,
+    "comments": 227,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.508155+00:00"
+  },
+  {
+    "id": "50999227",
+    "source": "hackernews",
+    "title": "\u201cI can't give you that tokenizer\u201d",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "score": 2926,
+    "comments": 815,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.567512+00:00"
+  },
+  {
+    "id": "51039205",
+    "source": "hackernews",
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "score": 1645,
+    "comments": 478,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.591973+00:00"
+  },
+  {
+    "id": "51002442",
+    "source": "hackernews",
+    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "score": 1774,
+    "comments": 530,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.600177+00:00"
+  },
+  {
+    "id": "51008586",
+    "source": "hackernews",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "score": 1595,
+    "comments": 337,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.611593+00:00"
+  },
+  {
+    "id": "51011477",
+    "source": "hackernews",
+    "title": "New Inkling Interaction Model",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "score": 263,
+    "comments": 47,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.641234+00:00"
+  },
+  {
+    "id": "51047663",
+    "source": "hackernews",
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "score": 284,
+    "comments": 101,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.642986+00:00"
+  },
+  {
+    "id": "51046184",
+    "source": "hackernews",
+    "title": "A proposal for a new KDE design system",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "score": 378,
+    "comments": 192,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.725583+00:00"
+  },
+  {
+    "id": "51008888",
+    "source": "hackernews",
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "url": "https://news.ycombinator.com/item?id=51008888",
+    "score": 1063,
+    "comments": 131,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.730211+00:00"
+  },
+  {
+    "id": "51033885",
+    "source": "hackernews",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "score": 758,
+    "comments": 360,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.747093+00:00"
+  },
+  {
+    "id": "51039008",
+    "source": "hackernews",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "score": 558,
+    "comments": 249,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.767199+00:00"
+  },
+  {
+    "id": "50999769",
+    "source": "hackernews",
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "score": 941,
+    "comments": 1368,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.769320+00:00"
+  },
+  {
+    "id": "51052363",
+    "source": "hackernews",
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "score": 207,
+    "comments": 31,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.861792+00:00"
+  },
+  {
+    "id": "51048325",
+    "source": "hackernews",
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "score": 263,
+    "comments": 200,
+    "subreddit": null,
+    "qualified_at": "2026-12-28T02:29:58.890667+00:00"
+  }
+]
