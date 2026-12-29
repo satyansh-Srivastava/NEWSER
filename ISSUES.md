@@ -30,6 +30,82 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [91188ba7d0b7] `editor`: LLM call failed for 51070142: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [caa54b1e7939] `editor`: LLM call failed for 51083345: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [1417726782e6] `editor`: LLM call failed for 51052680: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [2614b5a56e0d] `editor`: LLM call failed for 51032454: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [c748e422dc9a] `editor`: LLM call failed for 51089303: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [12cd9dce73c6] `editor`: LLM call failed for 51079983: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [93933bdbb62d] `editor`: LLM call failed for 51070087: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [3993e3b1b88f] `editor`: LLM call failed for 51085372: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [e5b173884ccd] `editor`: LLM call failed for 51079241: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [38f1088d31f2] `editor`: LLM call failed for 51080118: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [07ade02d96ca] `editor`: LLM call failed for 51092820: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [eeb1364cf706] `editor`: LLM call failed for 51081476: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [3362400618f4] `editor`: LLM call failed for 51086663: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [a17e79b3d423] `editor`: LLM call failed for 51045308: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [c34b0886fbd4] `editor`: LLM call failed for 51080048: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [1c1ae862d3a6] `editor`: LLM call failed for 51080837: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [2f60a5edc900] `editor`: LLM call failed for 51085572: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [1098bf26a191] `editor`: LLM call failed for 51090253: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [53d8ea2d99e2] `editor`: LLM call failed for 51084462: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [65c02ac86d9d] `editor`: LLM call failed for 51086720: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [a369e0a1a682] `editor`: LLM call failed for 51093899: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [90d7374c2f76] `editor`: LLM call failed for 51089265: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [5d03375534b2] `editor`: LLM call failed for 51086990: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [7fbb6fb4e826] `editor`: LLM call failed for 51086611: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [2abe705c78da] `editor`: LLM call failed for 51092981: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [21b53018adba] `editor`: LLM call failed for 51090466: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [f220923b0d36] `editor`: LLM call failed for 51093851: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [676188797c4d] `editor`: LLM call failed for 51087429: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [b84559551074] `editor`: LLM call failed for 51093131: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [36df988140e4] `editor`: LLM call failed for 51093837: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [dfe20c216864] `editor`: LLM call failed for 51090336: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
+
+- [361e29ca166e] `extractor`: bot-blocked (403): https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de (first seen 2026-12-29)
+
+- [36cab24d15b3] `extractor`: failed to fetch https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/: HTTPSConnectionPool(host='www.media.mit.edu', port=443): Max retries exceeded with url: /projects/non-overlapping-floral-patterns/overview/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.media.mit.edu', port=443) at 0x7ff4021e9e10>, 'Connection to www.media.mit.edu timed out. (connect timeout=15)')) (first seen 2026-12-29)
+
+- [08bacf867e86] `extractor`: bot-block page detected: https://news.ycombinator.com/item?id=51080177 (first seen 2026-12-29)
+
+- [4634c795a698] `extractor`: bot-blocked (403): https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ (first seen 2026-12-29)
+
+- [a8fb2b8feca1] `extractor`: bot-blocked (403): https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1 (first seen 2026-12-29)
+
+- [16b84d9d5610] `extractor`: bot-blocked (403): https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html (first seen 2026-12-29)
+
+- [a6df044c14d2] `extractor`: HTTP 401 for https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ (first seen 2026-12-29)
+
 - [3fbd5b9de993] `editor`: LLM call failed for 51057952: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
 
 - [0a8981827fa3] `editor`: LLM call failed for 51063812: ANTHROPIC_API_KEY is not set (first seen 2026-12-28)
