@@ -30,6 +30,62 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [82f85ab0e8cb] `editor`: LLM call failed for 51098769: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [c713f07b3c35] `editor`: LLM call failed for 51084032: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [f7e388a2cf6a] `editor`: LLM call failed for 51093501: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [a9e2bbfaac13] `editor`: LLM call failed for 51083908: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [33b7cb35ecf8] `editor`: LLM call failed for 51097400: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [c64ca9051857] `editor`: LLM call failed for 51092939: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [beb65f6f9801] `editor`: LLM call failed for 51104927: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [9a66d84c91dd] `editor`: LLM call failed for 51095312: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [c2f19f1a0bd7] `editor`: LLM call failed for 51069475: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [a056455e0c5c] `editor`: LLM call failed for 51097527: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [345b184c984f] `editor`: LLM call failed for 51097445: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [870f65351f1f] `editor`: LLM call failed for 51098599: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [ff6b03aa6b67] `editor`: LLM call failed for 51104266: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [6ad479568d3a] `editor`: LLM call failed for 51102198: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [a5e0a0f0f5f2] `editor`: LLM call failed for 51107845: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [80bc85d9d1a0] `editor`: LLM call failed for 51104148: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [51c9af365122] `editor`: LLM call failed for 51101836: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [c1b33dc71bdb] `editor`: LLM call failed for 51106023: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [90085f6e5835] `editor`: LLM call failed for 51102377: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [91b0dedbc5ba] `editor`: LLM call failed for 51110905: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [83f4f0a36a3c] `editor`: LLM call failed for 51106419: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [691e4d2689e9] `editor`: LLM call failed for 51105330: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [26e98533eda9] `editor`: LLM call failed for 51109767: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [ffe2928d001d] `editor`: LLM call failed for 51104011: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [f0f5d0b8cc8e] `editor`: LLM call failed for 51109070: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
+
+- [148c4f85d8d0] `extractor`: HTTP 429 for http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html (first seen 2026-12-30)
+
+- [4e3f5a2cb069] `extractor`: bot-block page detected: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner (first seen 2026-12-30)
+
+- [66ff6b4b0998] `extractor`: bot-blocked (403): https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html (first seen 2026-12-30)
+
 - [91188ba7d0b7] `editor`: LLM call failed for 51070142: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
 
 - [caa54b1e7939] `editor`: LLM call failed for 51083345: ANTHROPIC_API_KEY is not set (first seen 2026-12-29)
