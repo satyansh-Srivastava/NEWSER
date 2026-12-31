@@ -30,6 +30,64 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [f44f27317bef] `editor`: LLM call failed for 51112813: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [290b2550d736] `editor`: LLM call failed for 51108394: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [3653ac984ba8] `editor`: LLM call failed for 51098506: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [17cb4ae997fa] `editor`: LLM call failed for 51109304: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [b4f9ba0e95cd] `editor`: LLM call failed for 51108351: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [174368b51878] `editor`: LLM call failed for 51105149: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [abed4b26c70e] `editor`: LLM call failed for 51110347: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [7d609109ea02] `editor`: LLM call failed for 51104864: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [75e7095a1811] `editor`: LLM call failed for 51099258: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [9ae460d0aafc] `editor`: LLM call failed for 51106581: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [f460d277a938] `editor`: LLM call failed for 51111927: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [4e972b817656] `editor`: LLM call failed for 51114459: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [5e0809b8d6a3] `editor`: LLM call failed for 51115249: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [29418adad3bf] `editor`: LLM call failed for 51102346: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [e631f54fdc27] `editor`: LLM call failed for 51115843: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [1f0aa670ef05] `editor`: LLM call failed for 51121469: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [996ce2e460b8] `editor`: LLM call failed for 51117176: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [d17b10808dd8] `editor`: LLM call failed for 51121758: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [45f341451c68] `editor`: LLM call failed for 51090202: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [d5e9bbcda4e2] `editor`: LLM call failed for 51123718: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [12de6a7f2f64] `editor`: LLM call failed for 51120843: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [188152564afa] `editor`: LLM call failed for 51120884: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [c89a705ce72a] `editor`: LLM call failed for 51121362: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [1722b877a723] `editor`: LLM call failed for 51125724: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [adba8acc49e7] `editor`: LLM call failed for 51120999: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
+
+- [827bb4bfa31f] `extractor`: bot-blocked (403): https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ (first seen 2026-12-31)
+
+- [d836ec083d86] `extractor`: failed to fetch https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15) (first seen 2026-12-31)
+
+- [665a2c15486a] `extractor`: bot-blocked (403): https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to (first seen 2026-12-31)
+
+- [3ebc9f399d19] `extractor`: bot-blocked (403): https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html (first seen 2026-12-31)
+
 - [82f85ab0e8cb] `editor`: LLM call failed for 51098769: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
 
 - [c713f07b3c35] `editor`: LLM call failed for 51084032: ANTHROPIC_API_KEY is not set (first seen 2026-12-30)
