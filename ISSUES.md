@@ -30,6 +30,64 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [01a07750ae8a] `editor`: LLM call failed for 51118740: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [84cf1e7b340c] `editor`: LLM call failed for 51102137: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [6abff245a321] `editor`: LLM call failed for 51116563: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [2e5b13d9c4d5] `editor`: LLM call failed for 51123381: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [44081028881e] `editor`: LLM call failed for 51127216: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [9eb7edcd3842] `editor`: LLM call failed for 51133791: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [fb851a677849] `editor`: LLM call failed for 51131263: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [076ed0780257] `editor`: LLM call failed for 51129195: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [0c0049343f5d] `editor`: LLM call failed for 51120890: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [decb75366c39] `editor`: LLM call failed for 51135759: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [7b9c34d57533] `editor`: LLM call failed for 51130327: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [57783576a600] `editor`: LLM call failed for 51076195: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [9d6d470286c7] `editor`: LLM call failed for 51129845: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [5f7991a42ae0] `editor`: LLM call failed for 51133483: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [30a58e28f954] `editor`: LLM call failed for 51138850: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [12b51376c2d1] `editor`: LLM call failed for 51129807: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [8a6448cd81f5] `editor`: LLM call failed for 51133672: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [f82f6fc2decd] `editor`: LLM call failed for 51132881: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [b131399a0ec8] `editor`: LLM call failed for 51131787: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [4d7acfbaddf1] `editor`: LLM call failed for 51140369: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [10ac277b62d1] `editor`: LLM call failed for 51134890: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [61d485c4fda9] `editor`: LLM call failed for 51136885: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [fa6d0aae3e5e] `editor`: LLM call failed for 51139671: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [4e70c84a2c7b] `editor`: LLM call failed for 51138528: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
+
+- [605141fdad7c] `extractor`: bot-blocked (403): https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ (first seen 2027-01-01)
+
+- [13d70bac2b47] `extractor`: bot-blocked (403): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ (first seen 2027-01-01)
+
+- [b902942aa931] `extractor`: bot-block page detected: https://news.ycombinator.com/item?id=51131916 (first seen 2027-01-01)
+
+- [8fde5a0d4a1f] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=51090202 (first seen 2027-01-01)
+
+- [08d5b0d0cf31] `extractor`: HTTP 429 for https://news.ycombinator.com/item?id=51130763 (first seen 2027-01-01)
+
 - [f44f27317bef] `editor`: LLM call failed for 51112813: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)
 
 - [290b2550d736] `editor`: LLM call failed for 51108394: ANTHROPIC_API_KEY is not set (first seen 2026-12-31)

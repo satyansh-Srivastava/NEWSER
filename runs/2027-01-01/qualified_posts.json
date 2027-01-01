@@ -1,0 +1,482 @@
+[
+  {
+    "id": "51138528",
+    "source": "hackernews",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "score": 760,
+    "comments": 550,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.011259+00:00"
+  },
+  {
+    "id": "51139671",
+    "source": "hackernews",
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "score": 327,
+    "comments": 247,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.011289+00:00"
+  },
+  {
+    "id": "51136885",
+    "source": "hackernews",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "score": 646,
+    "comments": 158,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.021439+00:00"
+  },
+  {
+    "id": "51134890",
+    "source": "hackernews",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "score": 710,
+    "comments": 543,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.031626+00:00"
+  },
+  {
+    "id": "51140369",
+    "source": "hackernews",
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "score": 247,
+    "comments": 210,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.040301+00:00"
+  },
+  {
+    "id": "51131787",
+    "source": "hackernews",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "score": 324,
+    "comments": 56,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.116876+00:00"
+  },
+  {
+    "id": "51132881",
+    "source": "hackernews",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "score": 253,
+    "comments": 148,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.118191+00:00"
+  },
+  {
+    "id": "51133672",
+    "source": "hackernews",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "score": 1340,
+    "comments": 473,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.120917+00:00"
+  },
+  {
+    "id": "51129807",
+    "source": "hackernews",
+    "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "score": 274,
+    "comments": 86,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.224412+00:00"
+  },
+  {
+    "id": "51138850",
+    "source": "hackernews",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "score": 358,
+    "comments": 142,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.237077+00:00"
+  },
+  {
+    "id": "51133483",
+    "source": "hackernews",
+    "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+    "score": 412,
+    "comments": 277,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.242081+00:00"
+  },
+  {
+    "id": "51129845",
+    "source": "hackernews",
+    "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "url": "https://github.com/sunmodza/picgrep",
+    "score": 209,
+    "comments": 40,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.327243+00:00"
+  },
+  {
+    "id": "51130763",
+    "source": "hackernews",
+    "title": "Tell HN: Happy New Year",
+    "url": "https://news.ycombinator.com/item?id=51130763",
+    "score": 736,
+    "comments": 251,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.340989+00:00"
+  },
+  {
+    "id": "51120999",
+    "source": "hackernews",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 1264,
+    "comments": 594,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.430992+00:00"
+  },
+  {
+    "id": "51076195",
+    "source": "hackernews",
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "score": 229,
+    "comments": 74,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.437723+00:00"
+  },
+  {
+    "id": "51130327",
+    "source": "hackernews",
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "score": 501,
+    "comments": 512,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.446027+00:00"
+  },
+  {
+    "id": "51090202",
+    "source": "hackernews",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "score": 1179,
+    "comments": 785,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.450666+00:00"
+  },
+  {
+    "id": "51135759",
+    "source": "hackernews",
+    "title": "Most frontier labs are tracking you, and you cannot stop them",
+    "url": "https://awfulaitools.com/blog",
+    "score": 442,
+    "comments": 222,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.455612+00:00"
+  },
+  {
+    "id": "51120884",
+    "source": "hackernews",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "score": 1128,
+    "comments": 241,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.533513+00:00"
+  },
+  {
+    "id": "51125724",
+    "source": "hackernews",
+    "title": "Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "score": 697,
+    "comments": 439,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.535039+00:00"
+  },
+  {
+    "id": "51120890",
+    "source": "hackernews",
+    "title": "Vegetables are now half as nutritious than 60 years ago?",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "score": 472,
+    "comments": 245,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.551293+00:00"
+  },
+  {
+    "id": "51129195",
+    "source": "hackernews",
+    "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+    "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+    "score": 444,
+    "comments": 162,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.555576+00:00"
+  },
+  {
+    "id": "51123718",
+    "source": "hackernews",
+    "title": "RSS is the modern web at a more sensible pace",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "score": 477,
+    "comments": 207,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.630864+00:00"
+  },
+  {
+    "id": "51094394",
+    "source": "hackernews",
+    "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+    "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+    "score": 434,
+    "comments": 260,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.632363+00:00"
+  },
+  {
+    "id": "51131263",
+    "source": "hackernews",
+    "title": "I just stole $960 from the lemmy.1095.me spambots",
+    "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+    "score": 210,
+    "comments": 32,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.717119+00:00"
+  },
+  {
+    "id": "51109070",
+    "source": "hackernews",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 1430,
+    "comments": 651,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.736456+00:00"
+  },
+  {
+    "id": "51133791",
+    "source": "hackernews",
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "score": 255,
+    "comments": 263,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.746130+00:00"
+  },
+  {
+    "id": "51104011",
+    "source": "hackernews",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1779,
+    "comments": 881,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.759625+00:00"
+  },
+  {
+    "id": "51120843",
+    "source": "hackernews",
+    "title": "Shrooms.md \u2013 recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "score": 703,
+    "comments": 190,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.759640+00:00"
+  },
+  {
+    "id": "51127216",
+    "source": "hackernews",
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "score": 332,
+    "comments": 112,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.768795+00:00"
+  },
+  {
+    "id": "51121758",
+    "source": "hackernews",
+    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "score": 364,
+    "comments": 319,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.813175+00:00"
+  },
+  {
+    "id": "51121362",
+    "source": "hackernews",
+    "title": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "score": 509,
+    "comments": 313,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.859514+00:00"
+  },
+  {
+    "id": "51131916",
+    "source": "hackernews",
+    "title": "4chan has now banned real pornography site-wide",
+    "url": "https://news.ycombinator.com/item?id=51131916",
+    "score": 455,
+    "comments": 733,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.875617+00:00"
+  },
+  {
+    "id": "51121955",
+    "source": "hackernews",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "score": 560,
+    "comments": 445,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.878375+00:00"
+  },
+  {
+    "id": "51121469",
+    "source": "hackernews",
+    "title": "Withings' reverses banning GrapheneOS after pressure",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "score": 284,
+    "comments": 89,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.891594+00:00"
+  },
+  {
+    "id": "51123381",
+    "source": "hackernews",
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "score": 212,
+    "comments": 120,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.921871+00:00"
+  },
+  {
+    "id": "51109767",
+    "source": "hackernews",
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "score": 858,
+    "comments": 550,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.944967+00:00"
+  },
+  {
+    "id": "51115843",
+    "source": "hackernews",
+    "title": "A fast, formally verified, and trustworthy Wasm compiler",
+    "url": "https://arxiv.org/abs/2612.42643",
+    "score": 216,
+    "comments": 71,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.951797+00:00"
+  },
+  {
+    "id": "51119124",
+    "source": "hackernews",
+    "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+    "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+    "score": 609,
+    "comments": 306,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.968408+00:00"
+  },
+  {
+    "id": "51125217",
+    "source": "hackernews",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "score": 232,
+    "comments": 83,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:44.980511+00:00"
+  },
+  {
+    "id": "51101836",
+    "source": "hackernews",
+    "title": "Times the US military tried to shoot down the planet Venus",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "score": 362,
+    "comments": 83,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.077735+00:00"
+  },
+  {
+    "id": "51106419",
+    "source": "hackernews",
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "score": 905,
+    "comments": 435,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.104814+00:00"
+  },
+  {
+    "id": "51102346",
+    "source": "hackernews",
+    "title": "Terry A. Davis",
+    "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+    "score": 240,
+    "comments": 114,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.181904+00:00"
+  },
+  {
+    "id": "51117176",
+    "source": "hackernews",
+    "title": "A list of websites that are closed for the holidays",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "score": 390,
+    "comments": 236,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.183489+00:00"
+  },
+  {
+    "id": "51116563",
+    "source": "hackernews",
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "score": 252,
+    "comments": 140,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.190540+00:00"
+  },
+  {
+    "id": "51102137",
+    "source": "hackernews",
+    "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "score": 201,
+    "comments": 60,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.194092+00:00"
+  },
+  {
+    "id": "51118740",
+    "source": "hackernews",
+    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "score": 205,
+    "comments": 56,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.259153+00:00"
+  },
+  {
+    "id": "51127182",
+    "source": "hackernews",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "score": 603,
+    "comments": 160,
+    "subreddit": null,
+    "qualified_at": "2027-01-01T03:22:45.283808+00:00"
+  }
+]
