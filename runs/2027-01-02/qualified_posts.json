@@ -1,0 +1,452 @@
+[
+  {
+    "id": "51147014",
+    "source": "hackernews",
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "score": 319,
+    "comments": 293,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.184974+00:00"
+  },
+  {
+    "id": "51147917",
+    "source": "hackernews",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "score": 498,
+    "comments": 467,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.195604+00:00"
+  },
+  {
+    "id": "51150413",
+    "source": "hackernews",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "score": 340,
+    "comments": 91,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.195625+00:00"
+  },
+  {
+    "id": "51148915",
+    "source": "hackernews",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "score": 706,
+    "comments": 236,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.199246+00:00"
+  },
+  {
+    "id": "51146184",
+    "source": "hackernews",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "score": 899,
+    "comments": 201,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.205516+00:00"
+  },
+  {
+    "id": "51147905",
+    "source": "hackernews",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "score": 304,
+    "comments": 192,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.205533+00:00"
+  },
+  {
+    "id": "51146328",
+    "source": "hackernews",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "score": 431,
+    "comments": 910,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.313052+00:00"
+  },
+  {
+    "id": "51148557",
+    "source": "hackernews",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "score": 268,
+    "comments": 95,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.322259+00:00"
+  },
+  {
+    "id": "51148479",
+    "source": "hackernews",
+    "title": "Chongqing on Cyberpunk 35mm",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "score": 211,
+    "comments": 57,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.325953+00:00"
+  },
+  {
+    "id": "51136885",
+    "source": "hackernews",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "score": 1087,
+    "comments": 264,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.332261+00:00"
+  },
+  {
+    "id": "51144680",
+    "source": "hackernews",
+    "title": "Welp, my thesis problem is probably solved now",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "score": 212,
+    "comments": 184,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.444637+00:00"
+  },
+  {
+    "id": "51144190",
+    "source": "hackernews",
+    "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+    "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "score": 336,
+    "comments": 115,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.461332+00:00"
+  },
+  {
+    "id": "51147543",
+    "source": "hackernews",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "score": 436,
+    "comments": 387,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.559425+00:00"
+  },
+  {
+    "id": "51137492",
+    "source": "hackernews",
+    "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+    "url": "https://thelastshelf.org/",
+    "score": 1035,
+    "comments": 230,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.594869+00:00"
+  },
+  {
+    "id": "51149357",
+    "source": "hackernews",
+    "title": "SpaceX takes ownership of all inputs to Grok",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "score": 281,
+    "comments": 88,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.702816+00:00"
+  },
+  {
+    "id": "51139671",
+    "source": "hackernews",
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "score": 891,
+    "comments": 646,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.731725+00:00"
+  },
+  {
+    "id": "51136895",
+    "source": "hackernews",
+    "title": "Bliss lies on the other side of boredom",
+    "url": "https://www.henrikkarlsson.xyz/p/boredom",
+    "score": 234,
+    "comments": 61,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.733791+00:00"
+  },
+  {
+    "id": "51139625",
+    "source": "hackernews",
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "score": 230,
+    "comments": 62,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.811226+00:00"
+  },
+  {
+    "id": "51141224",
+    "source": "hackernews",
+    "title": "Keeping SSH keys off my laptop",
+    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "score": 230,
+    "comments": 114,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.818464+00:00"
+  },
+  {
+    "id": "51145835",
+    "source": "hackernews",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "score": 419,
+    "comments": 280,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.829937+00:00"
+  },
+  {
+    "id": "51137210",
+    "source": "hackernews",
+    "title": "Optimus Gen 3 plays soccer [video]",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "score": 270,
+    "comments": 438,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.833341+00:00"
+  },
+  {
+    "id": "51143406",
+    "source": "hackernews",
+    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "score": 607,
+    "comments": 225,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.839567+00:00"
+  },
+  {
+    "id": "51134890",
+    "source": "hackernews",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "score": 964,
+    "comments": 621,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.851968+00:00"
+  },
+  {
+    "id": "51131787",
+    "source": "hackernews",
+    "title": "Performance Prompts",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "score": 362,
+    "comments": 63,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.944891+00:00"
+  },
+  {
+    "id": "51133672",
+    "source": "hackernews",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "score": 1483,
+    "comments": 739,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.947085+00:00"
+  },
+  {
+    "id": "51132881",
+    "source": "hackernews",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "score": 279,
+    "comments": 158,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:11.984345+00:00"
+  },
+  {
+    "id": "51076195",
+    "source": "hackernews",
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "score": 235,
+    "comments": 78,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.202483+00:00"
+  },
+  {
+    "id": "51138528",
+    "source": "hackernews",
+    "title": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "score": 1207,
+    "comments": 843,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.209162+00:00"
+  },
+  {
+    "id": "51090202",
+    "source": "hackernews",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "score": 1185,
+    "comments": 791,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.210861+00:00"
+  },
+  {
+    "id": "51129845",
+    "source": "hackernews",
+    "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "url": "https://github.com/sunmodza/picgrep",
+    "score": 226,
+    "comments": 43,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.217399+00:00"
+  },
+  {
+    "id": "51120999",
+    "source": "hackernews",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 1277,
+    "comments": 604,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.224208+00:00"
+  },
+  {
+    "id": "51129807",
+    "source": "hackernews",
+    "title": "Chromium is in F-Droid",
+    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "score": 310,
+    "comments": 91,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.225512+00:00"
+  },
+  {
+    "id": "51139409",
+    "source": "hackernews",
+    "title": "Ask HN: Good alternatives to Claude?",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "score": 536,
+    "comments": 350,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.309862+00:00"
+  },
+  {
+    "id": "51133483",
+    "source": "hackernews",
+    "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+    "score": 442,
+    "comments": 313,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.331827+00:00"
+  },
+  {
+    "id": "51139415",
+    "source": "hackernews",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "score": 212,
+    "comments": 178,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.349789+00:00"
+  },
+  {
+    "id": "51094394",
+    "source": "hackernews",
+    "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+    "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+    "score": 439,
+    "comments": 261,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.354034+00:00"
+  },
+  {
+    "id": "51120884",
+    "source": "hackernews",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "score": 1149,
+    "comments": 248,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.403282+00:00"
+  },
+  {
+    "id": "51109070",
+    "source": "hackernews",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 1433,
+    "comments": 655,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.483170+00:00"
+  },
+  {
+    "id": "51120890",
+    "source": "hackernews",
+    "title": "Vegetables are now half as nutritious than 60 years ago?",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "score": 485,
+    "comments": 250,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.487064+00:00"
+  },
+  {
+    "id": "51104011",
+    "source": "hackernews",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1780,
+    "comments": 883,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.491364+00:00"
+  },
+  {
+    "id": "51130763",
+    "source": "hackernews",
+    "title": "Tell HN: Happy New Year",
+    "url": "https://news.ycombinator.com/item?id=51130763",
+    "score": 751,
+    "comments": 262,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.603749+00:00"
+  },
+  {
+    "id": "51125212",
+    "source": "hackernews",
+    "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "score": 202,
+    "comments": 61,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.611254+00:00"
+  },
+  {
+    "id": "51140369",
+    "source": "hackernews",
+    "title": "What do people do all day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "score": 365,
+    "comments": 344,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.630022+00:00"
+  },
+  {
+    "id": "51123718",
+    "source": "hackernews",
+    "title": "RSS is the modern web at a more sensible pace",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "score": 492,
+    "comments": 213,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.650390+00:00"
+  },
+  {
+    "id": "51125724",
+    "source": "hackernews",
+    "title": "Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "score": 702,
+    "comments": 462,
+    "subreddit": null,
+    "qualified_at": "2027-01-02T02:59:12.712019+00:00"
+  }
+]

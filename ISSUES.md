@@ -30,6 +30,54 @@ guards it — not when the symptom merely stops appearing.
 ## Open observations
 
 <!-- OPEN-OBSERVATIONS -->
+- [584b8d75e2a5] `editor`: LLM call failed for 51125212: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [5fcd988c7b74] `editor`: LLM call failed for 51130763: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [841ad16c889a] `editor`: LLM call failed for 51139409: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [0d913a28294a] `editor`: LLM call failed for 51143406: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [5b8ebd97d20d] `editor`: LLM call failed for 51145835: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [9bb90f748e22] `editor`: LLM call failed for 51141224: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [3565c2c5fd02] `editor`: LLM call failed for 51139625: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [911b9cf32c5c] `editor`: LLM call failed for 51136895: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [21fd90839688] `editor`: LLM call failed for 51149357: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [d1d6ccd81072] `editor`: LLM call failed for 51137492: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [6fb8586e141e] `editor`: LLM call failed for 51144190: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [dfc9f5a2dbd5] `editor`: LLM call failed for 51144680: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [11de88665575] `editor`: LLM call failed for 51148479: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [d529ca865b09] `editor`: LLM call failed for 51148557: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [9591b471c7d4] `editor`: LLM call failed for 51146328: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [2cca51a6fc67] `editor`: LLM call failed for 51147905: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [7439f70734dd] `editor`: LLM call failed for 51146184: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [031ad1e18d73] `editor`: LLM call failed for 51148915: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [ed7806dc7756] `editor`: LLM call failed for 51150413: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [214b3803eb1c] `editor`: LLM call failed for 51147917: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [5ad81d7a82ad] `editor`: LLM call failed for 51147014: ANTHROPIC_API_KEY is not set (first seen 2027-01-02)
+
+- [aa19cd2b052c] `extractor`: bot-blocked (403): https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions (first seen 2027-01-02)
+
+- [0e7ef426926e] `extractor`: HTTP 429 for https://www.youtube.com/watch?v=QdqXwaX1sqg (first seen 2027-01-02)
+
+- [7d45076224ff] `extractor`: bot-blocked (403): https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ (first seen 2027-01-02)
+
 - [01a07750ae8a] `editor`: LLM call failed for 51118740: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
 
 - [84cf1e7b340c] `editor`: LLM call failed for 51102137: ANTHROPIC_API_KEY is not set (first seen 2027-01-01)
